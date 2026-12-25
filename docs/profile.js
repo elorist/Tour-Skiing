@@ -5,7 +5,7 @@ const danger = document.querySelector('#danger');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 export const icon = name => `<svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#${name}"/></svg>`;
-export const photoUrl = (tour, i = 0) => `./assets/tours/${encodeURIComponent(tour.id)}-${i + 1}.webp`;
+export const photoUrl = (tour, i = 0) => `./assets/tours/${encodeURIComponent(tour.id)}-${i + 1}.webp?v=2`;
 export const escapeText = text => String(text).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
@@ -38,6 +38,12 @@ function showDanger(tour) {
   danger.showModal();
 }
 
+function photoCredit(photo) {
+  const title = escapeText(`${photo.title} on Wikimedia Commons`);
+  return `<a class="photo-source" href="${escapeText(photo.source)}" title="${title}" target="_blank" rel="noopener noreferrer">${escapeText(photo.author)}<span class="sr-only">, ${title}</span></a>
+    · <a class="photo-license" href="${escapeText(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(photo.license)}</a>`;
+}
+
 function photoViewer(tour, index, onChange) {
   viewer.innerHTML = `
     ${closeButton('Close photo viewer')}
@@ -51,9 +57,11 @@ function photoViewer(tour, index, onChange) {
   function move(step) {
     index = (index + step + tour.photos.length) % tour.photos.length;
     image.src = photoUrl(tour, index);
-    image.alt = tour.photos[index];
-    viewer.querySelector('figcaption').textContent =
-      `${index + 1} / ${tour.photos.length}  ·  ${tour.photos[index]}`;
+    const photo = tour.photos[index];
+    image.alt = photo.alt;
+    viewer.querySelector('figcaption').innerHTML = `
+      ${index + 1} / ${tour.photos.length} · ${escapeText(photo.alt)}
+      <span class="byline">Photo by ${photoCredit(photo)}</span>`;
     onChange(index);
   }
   viewer.querySelector('.view-prev').onclick = () => move(-1);
@@ -96,7 +104,7 @@ function details(tour) {
       <p>${escapeText(tour.bio)}</p>
       <dl>${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${escapeText(value)}</dd></div>`).join('')}</dl>
       <button class="detail-photo" data-photo="1" aria-label="Enlarge second photo">
-        <img src="${photoUrl(tour, 1)}" alt="${escapeText(tour.photos[1])}" loading="lazy" draggable="false">
+        <img src="${photoUrl(tour, 1)}" alt="${escapeText(tour.photos[1].alt)}" style="object-position:${escapeText(tour.photos[1].focus)}" loading="lazy" draggable="false">
         ${icon('expand')}
       </button>
       <h3>${icon('snow')} Snow</h3>
@@ -104,12 +112,17 @@ function details(tour) {
       <h3>${icon('view')} Views</h3>
       <p>${escapeText(tour.view)}</p>
       <button class="detail-photo" data-photo="2" aria-label="Enlarge third photo">
-        <img src="${photoUrl(tour, 2)}" alt="${escapeText(tour.photos[2])}" loading="lazy" draggable="false">
+        <img src="${photoUrl(tour, 2)}" alt="${escapeText(tour.photos[2].alt)}" style="object-position:${escapeText(tour.photos[2].focus)}" loading="lazy" draggable="false">
         ${icon('expand')}
       </button>
       <h3>${escapeText(tour.prompt)}</h3>
       <p>${escapeText(tour.answer)}</p>
-      <p class="fiction">Fictional tour and conditions · AI-generated photos</p>
+      <p class="fiction">The tour and conditions are fictional.</p>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ol>${tour.photos.map(photo => `<li>${photoCredit(photo)}</li>`).join('')}</ol>
+        <span>Photos from Wikimedia Commons, resized for Skinder. Tap a name for the original.</span>
+      </details>
       <button class="to-top secondary">${icon('up')} Back to photos</button>
     </div>`;
 }
@@ -125,7 +138,7 @@ export function buildProfile(tour, number) {
     <div class="scroll" tabindex="0" role="region" aria-label="Scrollable tour profile">
       <div class="cover">
         <div class="photo">
-          <img class="hero" src="${photoUrl(tour)}" alt="${escapeText(tour.photos[0])}" draggable="false" fetchpriority="${number === 1 ? 'high' : 'auto'}">
+          <img class="hero" alt="" draggable="false" fetchpriority="${number === 1 ? 'high' : 'auto'}">
           <div class="photo-bars" aria-hidden="true">${tour.photos.map(() => '<i></i>').join('')}</div>
           ${reviewing ? '' : `<div class="position">${icon('stack')} ${number} / ${ROUND_SIZE}</div>`}
           <button class="photo-nav prev" aria-label="Previous photo">${icon('left')}</button>
@@ -167,7 +180,8 @@ export function buildProfile(tour, number) {
   function select(index) {
     current = (index + tour.photos.length) % tour.photos.length;
     image.src = photoUrl(tour, current);
-    image.alt = tour.photos[current];
+    image.alt = tour.photos[current].alt;
+    image.style.objectPosition = tour.photos[current].focus;
     bars.forEach((bar, i) => bar.classList.toggle('selected', i === current));
     find('.photo-count').textContent = `Photo ${current + 1} of ${tour.photos.length}`;
   }

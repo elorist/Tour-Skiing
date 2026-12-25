@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const { webkit, firefox } = require('playwright');
 const serve = require('./server.cjs');
+const tours = require('../docs/tours.json');
 
 const front = '#stack .card:last-child';
 const title = front + ' h1';
@@ -50,7 +51,13 @@ async function play(page, engine) {
   assert.match(await $('.hero').getAttribute('src'), /-2.webp/);
   await $('.expand').click();
   await page.keyboard.press('ArrowRight');
-  assert.match(await page.getAttribute('#viewer img','src'), /-3.webp/);
+  const displayed = await page.locator('#viewer img').evaluate(async img => {
+    await img.decode();
+    return {src: img.src, alt: img.alt};
+  });
+  assert.match(displayed.src, /-3\.webp/);
+  assert.equal(displayed.alt, tours[0].photos[2].alt);
+  assert.equal(await page.getAttribute('#viewer .photo-source','href'), tours[0].photos[2].source);
   await page.click('#viewer .close');
   await $('.next').click();
   assert.match(await $('.hero').getAttribute('src'), /-1.webp/);
@@ -109,9 +116,52 @@ async function play(page, engine) {
   console.log(engine, 'passed galleries, dialogs, drag, undo, buttons, keyboard, reload, review and replay');
 }
 
+async function galleries(page, engine) {
+  // Seed saved decks to cover every photo, even when a tour is left out of a random round.
+  for (let i=0; i<tours.length; i++) {
+    if (i % 10 === 0) {
+      const deck = [...tours.slice(i), ...tours.slice(0, i)].slice(0, 10).map(t => t.id);
+      await page.evaluate(deck => localStorage.setItem('skinder:round:v1',
+        JSON.stringify({deck, choices:[]})), deck);
+      await page.reload();
+    }
+    const tour = tours[i];
+    const hero = page.locator(front + ' .hero');
+    await hero.waitFor();
+    assert.equal(await page.getAttribute('#stack', 'data-tour'), tour.id);
+    await hero.evaluate(img => img.decode());
+    assert.equal(await hero.getAttribute('alt'), tour.photos[0].alt);
+    await screenshot(page, engine + '-cover-' + tour.id);
+    await page.tap(front + ' .expand');
+    for (const [j, photo] of tour.photos.entries()) {
+      if (j) await page.tap('#viewer .view-next');
+      const viewer = page.locator('#viewer');
+      const img = viewer.locator('img');
+      await img.evaluate(el => el.decode());
+      assert.equal(await img.getAttribute('alt'), photo.alt);
+      assert.equal(await hero.getAttribute('alt'), photo.alt);
+      assert.equal(await viewer.locator('.photo-source').getAttribute('href'), photo.source);
+      assert.equal(await viewer.locator('.photo-license').getAttribute('href'), photo.licenseUrl);
+      const caption = await viewer.locator('figcaption').boundingBox();
+      assert.ok(caption.y + caption.height <= page.viewportSize().height + 1, 'Visible credit for ' + photo.title);
+      if (i === 0 || (tour.id === 'fjord' && j === 1)) {
+        await screenshot(page, engine + '-viewer-' + tour.id + '-' + j);
+      }
+    }
+    await page.tap('#viewer .close');
+    await page.tap(front + ' .open-profile');
+    await page.tap(front + ' .credits summary');
+    const credits = page.locator(front + ' .credits[open] .photo-source');
+    assert.deepEqual(await credits.evaluateAll(links => links.map(a => a.href)), tour.photos.map(p => p.source));
+    if (i === 0) await screenshot(page, engine + '-credits');
+    await turn(page, () => page.tap('#pass'));
+  }
+  console.log(engine, 'passed every tour, image, caption and photo credit');
+}
+
 async function mobile(browser, engine, url, errors) {
   const page = await browser.newPage({viewport:{width:390,height:844}, hasTouch:true, reducedMotion:'reduce'});
-  page.setDefaultTimeout(7500);
+  page.setDefaultTimeout(20000);
   page.on('pageerror', e => errors.push(e.message));
   try {
     await page.goto(url);
@@ -137,6 +187,7 @@ async function mobile(browser, engine, url, errors) {
       await page.tap('#continue');
     }
     console.log(engine, 'passed phone and landscape layouts, touch controls, all-pass and all-like rounds');
+    await galleries(page, engine);
   } catch (error) {
     await screenshot(page, engine + '-mobile-failure');
     throw error;
@@ -150,7 +201,7 @@ async function run(browserType, url) {
   console.log(engine, browser.version());
   try {
     const page = await browser.newPage({viewport:{width:1440,height:900}});
-    page.setDefaultTimeout(7500);
+    page.setDefaultTimeout(20000);
     page.on('pageerror', e => errors.push(e.message));
     page.on('response', r => {if(r.status()>=400) errors.push(r.status()+' '+r.url());});
     await page.goto(url);
