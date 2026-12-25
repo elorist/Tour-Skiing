@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Skinder · Love at first descent</title>
+  <meta name="description" content="Swipe on ten ski tours, from pristine powder to regrettable forestry roads. Find out which lines you’d fall for.">
+  <meta name="theme-color" content="#f5f8fc">
+  <meta property="og:title" content="Skinder · Love at first descent">
+  <meta property="og:description" content="Ten fictional ski tours. Some serious chemistry. A suspicious amount of ice.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://elorist.github.io/Tour-Skiing/assets/preview.jpg">
+  <meta property="og:image:alt" content="A ski tourer on a glowing snowy ridge at sunrise.">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/app-icon.png">
+  <link rel="preload" href="./assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="brand">
+        <img src="./assets/mark.svg" alt="" width="44" height="38">
+        <span>Skinder</span>
+      </div>
+      <span class="motto">Love at first descent.</span>
+      <nav aria-label="Skinder">
+        <button id="matches" class="match-button" disabled>
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#heart"/></svg>
+          Matches <span id="match-count">0</span>
+        </button>
+        <button id="help" class="help-button" aria-label="How to play" title="How to play">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#help"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="loading" role="status">
+      <noscript>Skinder needs JavaScript to deal your ten tours. Please enable it and reload.</noscript>
+    </div>
+    <section id="game" aria-label="Discover ski tours" hidden>
+      <div id="stack"></div>
+      <div class="actions" role="group" aria-label="Swipe controls">
+        <button class="choice pass" id="pass" aria-label="Pass" title="Pass (left arrow)" aria-keyshortcuts="ArrowLeft">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#cross"/></svg>
+        </button>
+        <button class="choice undo" id="undo" aria-label="Undo last swipe" title="Undo last swipe (Z)" aria-keyshortcuts="z" disabled>
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#undo"/></svg>
+        </button>
+        <button class="choice like" id="like" aria-label="Like" title="Like (right arrow)" aria-keyshortcuts="ArrowRight">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#heart"/></svg>
+        </button>
+      </div>
+      <div id="hints" aria-hidden="true">
+        <span><kbd>←</kbd> Pass</span>
+        <span><kbd>↑</kbd> Profile</span>
+        <span><kbd>→</kbd> Like</span>
+      </div>
+    </section>
+    <section id="results" aria-labelledby="results-title" hidden></section>
+  </main>
+
+  <dialog id="guide" class="sheet" aria-labelledby="guide-title">
+    <button class="close" aria-label="Close instructions" data-close autofocus>
+      <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#cross"/></svg>
+    </button>
+    <img src="./assets/mark.svg" alt="" width="52" height="45">
+    <h2 id="guide-title">Love at first descent.</h2>
+    <p>Meet ten ski tours. The number next to a name is the steepest slope in degrees.</p>
+    <ul class="tips">
+      <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#heart"/></svg>
+        <span>Swipe <strong>right</strong> to match or <strong>left</strong> to pass. You can also use the buttons or arrow keys.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#photos"/></svg>
+        <span>Tap the sides of a photo to browse. Swipe up, scroll or press <strong>↑</strong> for the full profile.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#undo"/></svg>
+        <span>Changed your mind? Tap <strong>Undo</strong> or press <strong>Z</strong>. After ten swipes, see all your matches.</span></li>
+    </ul>
+    <div class="notice">
+      <strong>Fictional tours and conditions</strong>
+      <p>Skinder is a parody. The images are AI-generated and the avalanche ratings are made up. Never plan a trip from this game. Check the official local avalanche bulletin.</p>
+    </div>
+    <button type="button" class="primary" data-close>Got it</button>
+  </dialog>
+  <dialog id="danger" class="sheet" aria-labelledby="danger-title"></dialog>
+  <dialog id="review" aria-label="Matched tour"></dialog>
+  <dialog id="viewer" aria-label="Photo viewer"></dialog>
+  <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

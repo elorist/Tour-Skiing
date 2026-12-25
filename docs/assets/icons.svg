@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="heart" viewBox="0 0 24 24">
+    <path d="M12 21C9.9 19.3 2 14.6 2 8.6 2 5.3 4.3 3 7.4 3c2 0 3.6 1 4.6 2.6C13 4 14.6 3 16.6 3 19.7 3 22 5.3 22 8.6c0 6-7.9 10.7-10 12.4Z"/>
+  </symbol>
+  <symbol id="help" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.5"/><path d="M9.3 9a2.8 2.8 0 1 1 4.5 2.2C12.7 12 12 12.5 12 13.7"/><path d="M12 17h0" stroke-width="2.6"/>
+  </symbol>
+  <symbol id="cross" viewBox="0 0 24 24">
+    <path d="M5 5l14 14m0-14L5 19"/>
+  </symbol>
+  <symbol id="undo" viewBox="0 0 24 24">
+    <path d="M4 10a8.5 8.5 0 1 1 1.8 8.2M3.5 4v6H10"/>
+  </symbol>
+  <symbol id="stack" viewBox="0 0 24 24">
+    <path d="m2 8 10-5 10 5-10 5Zm0 4 10 5 10-5M2 16l10 5 10-5"/>
+  </symbol>
+  <symbol id="pin" viewBox="0 0 24 24">
+    <path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+  </symbol>
+  <symbol id="photos" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m4 18 5-5 3 3 5-6 4 4"/>
+  </symbol>
+  <symbol id="expand" viewBox="0 0 24 24">
+    <path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/>
+  </symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="snow" viewBox="0 0 24 24">
+    <path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 3.5l3 3 3-3m-6 17 3-3 3 3M3.25 10.35l4.1-1.1-1.1-4.1m11.5 13.7-1.1-4.1 4.1-1.1M6.25 18.85l1.1-4.1-4.1-1.1m17.5-3.3-4.1-1.1 1.1-4.1"/>
+  </symbol>
+  <symbol id="mountain" viewBox="0 0 24 24">
+    <path d="m2 20 8.6-16a.9.9 0 0 1 1.6 0L21 20Zm3.8-7 3.1-1.7 2.8 2.1 2.2-2 2.9 1.1M15.3 9.6l1.4-2.5a.7.7 0 0 1 1.3.1l4.1 8.1"/>
+  </symbol>
+  <symbol id="view" viewBox="0 0 24 24">
+    <path d="M2 12c2-3.8 5-7 10-7s8 3.2 10 7c-2 3.8-5 7-10 7s-8-3.2-10-7Z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </symbol>
+  <symbol id="warning" viewBox="0 0 24 24">
+    <path d="M10.3 4a2 2 0 0 1 3.4 0l8 14a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3Z"/><path d="M12 9v4m0 4h.01" stroke-width="2.3"/>
+  </symbol>
+  <symbol id="rotate" viewBox="0 0 24 24">
+    <path d="M21 5v5h-5M3 19v-5h5M4.6 9a8 8 0 0 1 13-2.8L21 10M3 14l3.4 3.8A8 8 0 0 0 19.4 15"/>
+  </symbol>
+  <symbol id="info" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9h0" stroke-width="2.5"/>
+  </symbol>
+</svg>

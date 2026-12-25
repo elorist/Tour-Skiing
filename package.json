@@ -1,0 +1,18 @@
+{
+  "name": "skinder",
+  "version": "1.0.0",
+  "description": "Love at first descent. A ten-tour swipe game for ski tourers.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tests/server.cjs",
+    "test": "node --test tests/round.test.js",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
