@@ -59,7 +59,7 @@ button, a {font:inherit; color:inherit; -webkit-tap-highlight-color:transparent;
 button {border:0; padding:0; cursor:pointer; background:none; display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; font-weight:650; transition:transform .18s ease, box-shadow .18s ease, background-color .18s ease,color .18s ease}
 button:disabled {cursor:default}
 button:not(:disabled):active {transform:scale(.95)}
-button:focus-visible, a:focus-visible, summary:focus-visible, .scroll:focus-visible {outline:3px solid #285bdc; outline-offset:3px}
+button:focus-visible, a:focus-visible, .scroll:focus-visible {outline:3px solid #285bdc; outline-offset:3px}
 .scroll:focus-visible {outline-offset:-3px}
 .icon {width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0; pointer-events:none}
 .sr-only {position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
@@ -109,7 +109,7 @@ main {min-height:calc(100dvh - var(--header) - var(--top)); padding:var(--margin
 .cover {height:100%; display:flex; flex-direction:column}
 .photo {position:relative; flex:1; isolation:isolate; min-height:0; color:#fff; background-color:#68819e; overflow:hidden; cursor:grab}
 .hero, .photo::after {position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none}
-.hero {display:block; object-fit:cover}
+.hero {display:block; object-fit:cover; object-position:50% 42%}
 .photo::after {content:""; background:linear-gradient(180deg,#0d213754,transparent 24%,transparent 53%,#06162933 66%,#061326de 100%)}
 .photo-bars {display:flex; gap:5px; position:absolute; top:15px; left:17px; right:17px; pointer-events:none}
 .photo-bars i {flex:1; height:4px; background:#ffffff66; box-shadow:0 1px 3px #16203012; border-radius:5px}
@@ -184,13 +184,7 @@ dd {font-size:17px; font-weight:750}
 .detail-photo {position:relative; width:100%; display:block; aspect-ratio:1.3; margin:21px 0; border-radius:16px; overflow:hidden; touch-action:pan-y pinch-zoom}
 .detail-photo img {width:100%; height:100%; display:block; object-fit:cover}
 .detail-photo .icon {color:white; position:absolute; top:14px; right:14px; filter:drop-shadow(0 1px 3px #0009)}
-.details .fiction {margin:24px 0 0; font-size:13px; color:var(--muted)}
-.credits {margin-bottom:18px; font-size:13px; color:#4d617b}
-.credits summary {width:fit-content; padding:9px 0; cursor:pointer; font-weight:700; font-size:14px; touch-action:pan-y pinch-zoom}
-.credits ol {padding-left:20px; margin-bottom:8px}
-.credits li {padding:4px 0}
-.credits a, .byline a {font-weight:620; text-underline-offset:3px}
-.photo-license {white-space:nowrap}
+.details .fiction {margin-top:23px; font-size:13px; color:var(--muted)}
 .primary, .secondary {display:flex; gap:10px; align-items:center; font-size:16px; width:100%; padding:14px 18px; border-radius:32px; font-weight:750}
 .primary {background:linear-gradient(110deg,#f14350,#d91c59); color:white; box-shadow:0 5px 16px #ef345420}
 .secondary {color:var(--muted); background:#f2f6fb}
@@ -240,12 +234,10 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
 .review-heading .icon {color:var(--coral); fill:currentColor; width:19px; height:19px}
 #review .card {top:50px; height:calc(100% - 50px); border-radius:0 0 var(--radius) var(--radius); box-shadow:none}
 #viewer {background:transparent; border-radius:0; max-width:100%; max-height:100%; width:100%; height:100%; box-shadow:none; color:white; overflow:hidden}
-#viewer::backdrop {background:#081323; backdrop-filter:none}
-#viewer figure {display:flex; flex-direction:column; align-items:center; height:100%; justify-content:center; gap:clamp(8px,2dvh,18px); padding:calc(12px + var(--top)) 0 calc(16px + var(--bottom))}
-#viewer img {display:block; object-fit:contain; max-width:100%; min-height:0; touch-action:pan-y pinch-zoom}
-#viewer figcaption {flex-shrink:0; padding:0 18px; font-weight:540; font-size:clamp(14px,2dvh,16px); line-height:1.45; text-align:center; text-wrap:balance}
-.byline {display:block; margin-top:6px; color:#c1d0e3; font-size:13px; font-weight:450}
-#viewer a:focus-visible {outline-color:white}
+#viewer::backdrop {background:#081323f5}
+#viewer figure {display:flex; flex-direction:column; align-items:center; height:100%; justify-content:center; gap:18px; padding:calc(20px + var(--top)) 0 calc(20px + var(--bottom))}
+#viewer img {display:block; object-fit:contain; max-width:100%; min-height:0; max-height:calc(100dvh - 110px); touch-action:pan-y pinch-zoom}
+#viewer figcaption {padding:0 18px; font-weight:540; font-size:15px; text-align:center}
 #viewer button {background:#21314999; color:white; border:1px solid #ffffff38; width:44px; height:44px; backdrop-filter:blur(6px)}
 #viewer .close {top:calc(18px + var(--top))}
 .view-prev, .view-next {top:calc(50% - 22px)}
@@ -346,6 +338,7 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
 @media (max-height:570px) and (orientation:landscape) {
   :root {--header:54px; --card-height:max(248px,100dvh - 78px - var(--top) - var(--bottom)); --action:58px; --margin:12px}
   #game {display:flex; width:min(100%,clamp(388px,119dvh,540px)); gap:25px}
+  .hero {object-position:center 36%}
   #stack {flex:1}
   .actions {flex-direction:column; margin-top:0; gap:16px}
   .motto {display:none}

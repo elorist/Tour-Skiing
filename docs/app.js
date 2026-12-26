@@ -1,5 +1,5 @@
 import { deal, decide, undo, matches, swipeDirection, validRound, ROUND_SIZE, STORE_KEY } from './round.js';
-import { buildProfile, closeButton, escapeText, icon, photoUrl } from './profile.js?v=2';
+import { buildProfile, closeButton, escapeText, icon, photoUrl } from './profile.js';
 
 const $ = selector => document.querySelector(selector);
 const stack = $('#stack');
@@ -97,7 +97,7 @@ function showMatches({ focus = true } = {}) {
         ${liked.map(id => {
           const tour = byId.get(id);
           return `<li><button data-match="${escapeText(id)}">
-            <img src="${photoUrl(tour)}" alt="" style="object-position:${escapeText(tour.photos[0].focus)}">
+            <img src="${photoUrl(tour)}" alt="">
             <span class="match-info">
               <strong>${escapeText(tour.name)} <span>${escapeText(tour.maxSlope)}°</span></strong>
               <small>${escapeText(tour.location)}</small>
@@ -205,7 +205,7 @@ stack.addEventListener('pointerdown', event => {
   if (busy || gesture || !event.isPrimary || event.button !== 0) return;
   const card = event.target.closest('.card');
   if (!card || card.inert) return;
-  const target = event.target.closest('button, a, summary') || card.querySelector('.scroll');
+  const target = event.target.closest('button') || card.querySelector('.scroll');
   target.setPointerCapture(event.pointerId);
   blockClickUntil = 0;
   gesture = {
@@ -310,7 +310,7 @@ document.addEventListener('keydown', event => {
 
 async function start() {
   try {
-    const response = await fetch('./tours.json?v=2', { cache: 'no-cache' });
+    const response = await fetch('./tours.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`Tours unavailable (${response.status})`);
     tours = await response.json();
     byId = new Map(tours.map(tour => [tour.id, tour]));

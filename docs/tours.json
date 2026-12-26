@@ -2,7 +2,7 @@
   {
     "id": "jungfrau",
     "name": "Velvet Ridge",
-    "location": "Schladminger Tauern, Austria",
+    "location": "Bernese Oberland, Switzerland",
     "maxSlope": 35,
     "freshSnowCm": 32,
     "ascentM": 1240,
@@ -11,86 +11,38 @@
     "distanceKm": 12.5,
     "time": "5 h 30 min",
     "aspect": "Northeast",
-    "bio": "I’m a morning person. By the time the valley wakes up, we’ll have a whole bowl of powder to ourselves. You can have the sunny side.",
-    "snow": "Boot-deep powder on a long traverse. A little squeeze between the rocks, then room for the biggest turns you’ve got.",
-    "view": "A perfect pyramid of a peak behind you. I’ll pretend I need a breather so you can turn around and look.",
+    "bio": "I’m a morning person. By the time the valley wakes up, we’ll have pink peaks in every direction and a whole bowl of powder to ourselves.",
+    "snow": "Boot-deep powder on a long, rolling ridge. One little wind lip just for showing off.",
+    "view": "Glaciers, a sea of clouds and every shade of pink in the paint shop.",
     "prompt": "My love language",
     "answer": "Breaking trail for you, then letting you drop in first.",
     "photos": [
-      {
-        "alt": "A skier in red climbs a steep slope with a pointed peak rising behind.",
-        "focus": "54% 64%",
-        "title": "Hochgolling0005.JPG",
-        "author": "Ewald Gabardi",
-        "source": "https://commons.wikimedia.org/wiki/File:Hochgolling0005.JPG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "Ski tourers follow a sunlit track into the Klafferkessel.",
-        "focus": "72% 65%",
-        "title": "Klafferkessel00318.JPG",
-        "author": "Ewald Gabardi",
-        "source": "https://commons.wikimedia.org/wiki/File:Klafferkessel00318.JPG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "A skier drops into a narrow chute below companions on a rocky ledge.",
-        "focus": "57% 54%",
-        "title": "Klafferkessel00329.JPG",
-        "author": "Ewald Gabardi",
-        "source": "https://commons.wikimedia.org/wiki/File:Klafferkessel00329.JPG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      }
+      "A skier follows a curving skin track toward a sunlit summit.",
+      "Rose-coloured light on the glaciers beyond the ridge.",
+      "Orange ski tips above an untracked bowl and a sea of cloud."
     ]
   },
   {
     "id": "branches",
     "name": "Branch Office",
-    "location": "Riisitunturi, Finland",
-    "maxSlope": 14,
+    "location": "Tyrol, Austria",
+    "maxSlope": 29,
     "freshSnowCm": 18,
-    "ascentM": 240,
-    "views": 4,
+    "ascentM": 680,
+    "views": 1,
     "avalancheTomorrow": 2,
     "distanceKm": 6.4,
-    "time": "3 h 15 min",
+    "time": "4 h",
     "aspect": "East",
     "bio": "I’m an intimate little forest tour. You’ll get close to nature. Most of it will go down the back of your jacket.",
-    "snow": "Eighteen centimetres on the ground. Another metre waiting to fall off a branch.",
-    "view": "A spruce. Behind it, in the right light, a very convincing woolly mammoth.",
-    "prompt": "My biggest green flag",
-    "answer": "I’ll hold the branch until you’re through.",
+    "snow": "Eighteen centimetres on the ground. Another forty waiting to fall off a branch.",
+    "view": "A spruce. Behind it, in the right light, another spruce.",
+    "prompt": "A green flag I look for",
+    "answer": "A folding saw.",
     "photos": [
-      {
-        "alt": "Two skiers in red pass trees buried under thick caps of snow.",
-        "focus": "0% 50%",
-        "title": "Skiing at Riisitunturi National Park.JPG",
-        "author": "Matkailuneuvonta",
-        "source": "https://commons.wikimedia.org/wiki/File:Skiing_at_Riisitunturi_National_Park.JPG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "A walker with a camera stands among tall, snow-laden trees in Lapland.",
-        "focus": "66% 79%",
-        "title": "Posio, Lapland (51126122646).jpg",
-        "author": "Nina R",
-        "source": "https://commons.wikimedia.org/wiki/File:Posio,_Lapland_(51126122646).jpg",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
-      },
-      {
-        "alt": "Snow bends the trees into strange shapes under a pink sky at dusk.",
-        "focus": "50% 53%",
-        "title": "Effect of polariser 2.jpg",
-        "author": "WiPhi267",
-        "source": "https://commons.wikimedia.org/wiki/File:Effect_of_polariser_2.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "A skier squeezed between the snow-covered spruce branches.",
+      "Orange ski tips meet a fallen trunk across the track.",
+      "A dusting of powder falls from the low branches."
     ]
   },
   {
@@ -107,43 +59,19 @@
     "aspect": "North",
     "bio": "My profile says I live by the sea. It leaves out the kilometre of vertical between my front door and the beach.",
     "snow": "A broad sweep of cold powder that turns to spring snow just above the birches.",
-    "view": "Deep blue water between two walls of white. Leave room on your phone for the same photo forty times.",
+    "view": "Turquoise water, little red cabins and mountains right down to the shore.",
     "prompt": "The way to my heart",
     "answer": "Leave a towel and a pair of dry socks on the jetty.",
     "photos": [
-      {
-        "alt": "A telemark skier in orange trousers turns above a blue fjord in northern Norway.",
-        "focus": "30% 76%",
-        "title": "Telemark skiing freeride Lyngen alpen.jpg",
-        "author": "Funcarver116",
-        "source": "https://commons.wikimedia.org/wiki/File:Telemark_skiing_freeride_Lyngen_alpen.jpg",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      },
-      {
-        "alt": "The snowy east face of Jiehkkevárri across the Lyngen fjord.",
-        "focus": "51% 48%",
-        "title": "Jiehkkevárri east face over Lyngen fjord, 2012 March.jpg",
-        "author": "Ximonic (Simo Räsänen)",
-        "source": "https://commons.wikimedia.org/wiki/File:Jiehkkev%C3%A1rri_east_face_over_Lyngen_fjord,_2012_March.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "A skier drops one knee into a telemark turn high above the water.",
-        "focus": "59% 59%",
-        "title": "Telemark skiing Lyngen Alpen Arnoya skitor.jpg",
-        "author": "Funcarver116",
-        "source": "https://commons.wikimedia.org/wiki/File:Telemark_skiing_Lyngen_Alpen_Arnoya_skitor.jpg",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      "Ski turns curl down a slope above a deep blue fjord.",
+      "Red wooden cabins on the shore at sunset.",
+      "Two skiers on the climb with Lyngen peaks across the water."
     ]
   },
   {
     "id": "ice",
     "name": "Ice Ice Maybe",
-    "location": "Segonzano, Italy",
+    "location": "Haute-Savoie, France",
     "maxSlope": 9,
     "freshSnowCm": 0,
     "ascentM": 310,
@@ -152,39 +80,15 @@
     "distanceKm": 11.6,
     "time": "3 h 15 min",
     "aspect": "West",
-    "bio": "I’m the white line through the woods. People keep mistaking me for a frozen river. The river’s the one that’s still flowing.",
+    "bio": "That little blue line on the map is a forestry road. That little blue patch on the road is the entire road.",
     "snow": "Last Tuesday’s rain, now polished to a mirror finish. Fantastic glide in every direction.",
-    "view": "Bare trees, the Rio Regnana and your own reflection, questioning your choices.",
+    "view": "You can see yourself in the ice, questioning your choices.",
     "prompt": "My most controversial opinion",
     "answer": "The walk back in ski boots is part of the experience.",
     "photos": [
-      {
-        "alt": "A ribbon of ice follows a road through a snowless valley in Trentino.",
-        "focus": "52% 55%",
-        "title": "Segonzano, loc Paludi - Strada ghiacciata 01.jpg",
-        "author": "Syrio",
-        "source": "https://commons.wikimedia.org/wiki/File:Segonzano,_loc_Paludi_-_Strada_ghiacciata_01.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "Solid ice covers the road from edge to edge as it bends into the woods.",
-        "focus": "48% 54%",
-        "title": "Segonzano, loc Paludi - Strada ghiacciata 02.jpg",
-        "author": "Syrio",
-        "source": "https://commons.wikimedia.org/wiki/File:Segonzano,_loc_Paludi_-_Strada_ghiacciata_02.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "The frozen road on the left runs alongside the flowing Rio Regnana on the right.",
-        "focus": "52% 61%",
-        "title": "Segonzano, loc Paludi - Strada ghiacciata e rio Regnana.jpg",
-        "author": "Syrio",
-        "source": "https://commons.wikimedia.org/wiki/File:Segonzano,_loc_Paludi_-_Strada_ghiacciata_e_rio_Regnana.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "An icy forest road bends into the mist.",
+      "Yellow ski tips on a sheet of refrozen water.",
+      "Touring gear at a wet and slushy trailhead."
     ]
   },
   {
@@ -201,90 +105,42 @@
     "aspect": "Northwest",
     "bio": "Tall, dramatic and a little narrow-minded. I like my espresso short and my jump turns even shorter.",
     "snow": "Chalky in the bottleneck, soft and wide open on the apron below.",
-    "view": "A sliver of sky between two walls of rock. Stay for the evening and the whole rose garden lights up.",
+    "view": "Pink limestone towers through a tiny gap in the skyline. The clouds fill in the rest.",
     "prompt": "Ideal first date",
     "answer": "A very long staircase followed by a very short ski.",
     "photos": [
-      {
-        "alt": "A line of ski tourers passes beneath the towering cliffs of the Catinaccio.",
-        "focus": "55% 61%",
-        "title": "Scialpinismo sotto il Catinaccio.jpg",
-        "author": "Giacomo Berardi",
-        "source": "https://commons.wikimedia.org/wiki/File:Scialpinismo_sotto_il_Catinaccio.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "A thin snow chute splits the rock walls of the Sella group.",
-        "focus": "56% 46%",
-        "title": "Canale Col d Alton.JPG",
-        "author": "Wolfgang Moroder",
-        "source": "https://commons.wikimedia.org/wiki/File:Canale_Col_d_Alton.JPG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "Warm light on the Rosengarten towers above a snowy meadow and dark forest.",
-        "focus": "50% 40%",
-        "title": "070406-10 Rosengarten.jpg",
-        "author": "Aconcagua",
-        "source": "https://commons.wikimedia.org/wiki/File:070406-10_Rosengarten.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      }
+      "A skier carves between sunlit limestone walls.",
+      "Dolomite towers glowing above the clouds.",
+      "Ski mountaineers climb the narrow chute on foot."
     ]
   },
   {
     "id": "flat",
     "name": "Flat White",
-    "location": "Breheimen, Norway",
-    "maxSlope": 12,
+    "location": "Hardangervidda, Norway",
+    "maxSlope": 3,
     "freshSnowCm": 6,
-    "ascentM": 215,
+    "ascentM": 45,
     "views": 0,
     "avalancheTomorrow": 1,
     "distanceKm": 23.8,
     "time": "5 h 45 min",
     "aspect": "All",
     "bio": "Looking for something long term. At kilometre twelve you might feel a spark. That’s your hip flexor.",
-    "snow": "Fresh enough to slow you down. On the way back I’ve arranged a slight downhill. You’ll know it by the way you still need to push.",
+    "snow": "Fresh enough to slow you down. Flat enough that you’ll leave the skins on both ways.",
     "view": "White sky, white ground. On a clear day you can see the difference.",
     "prompt": "Two truths and a lie",
     "answer": "I’m quiet. I’m spacious. It’s all downhill from here.",
     "photos": [
-      {
-        "alt": "Skiers disappear into flat light where the white slope meets the white sky.",
-        "focus": "1% 46%",
-        "title": "Downhill skiing in flat light.jpg",
-        "author": "Frankemann",
-        "source": "https://commons.wikimedia.org/wiki/File:Downhill_skiing_in_flat_light.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "A line of skiers heads toward a cloud-covered peak in Breheimen.",
-        "focus": "27% 64%",
-        "title": "The skiers following the marks with Tverrådalskyrkja in the background.jpg",
-        "author": "Frankemann",
-        "source": "https://commons.wikimedia.org/wiki/File:The_skiers_following_the_marks_with_Tverr%C3%A5dalskyrkja_in_the_background.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "A ski tourer kneels to adjust a boot in blowing snow.",
-        "focus": "36% 55%",
-        "title": "Fixing the shoes while snow is blowing.jpg",
-        "author": "Frankemann",
-        "source": "https://commons.wikimedia.org/wiki/File:Fixing_the_shoes_while_snow_is_blowing.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "A lone skier heads into a near whiteout on the plateau.",
+      "A red trail marker breaks the empty horizon.",
+      "Two frosted pole handles beside a straight ski track."
     ]
   },
   {
     "id": "powder",
     "name": "Pillow Talk",
-    "location": "Lech am Arlberg, Austria",
+    "location": "Hokkaido, Japan",
     "maxSlope": 31,
     "freshSnowCm": 58,
     "ascentM": 840,
@@ -294,44 +150,20 @@
     "time": "4 h 30 min",
     "aspect": "North",
     "bio": "I was going to write something charming, but I just lost my train of thought. And both my skis. They’re down there somewhere.",
-    "snow": "Very deep, very light. Every turn leaves a little cloud hanging in the air.",
-    "view": "Sunlit cliffs above Lech, briefly visible between face shots.",
+    "snow": "Very deep, very light. Every turn leaves a little cloud hanging in the birches.",
+    "view": "A perfect volcanic cone above the trees, briefly visible between face shots.",
     "prompt": "My simple pleasures",
-    "answer": "Cold cheeks, warm mittens and finding my other ski on the first try.",
+    "answer": "Hot springs, cold cheeks and a steaming bowl of miso ramen.",
     "photos": [
-      {
-        "alt": "A skier in a lime jacket bursts through a cloud of powder at Lech.",
-        "focus": "43% 53%",
-        "title": "Skiguides freeriding in Lech.jpg",
-        "author": "Andre Pedak",
-        "source": "https://commons.wikimedia.org/wiki/File:Skiguides_freeriding_in_Lech.jpg",
-        "license": "CC BY-SA 3.0 DE",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
-      },
-      {
-        "alt": "A blue-clad skier makes a powder turn beneath sunlit cliffs.",
-        "focus": "25% 76%",
-        "title": "Freeride Lech.jpg",
-        "author": "Andre Pedak",
-        "source": "https://commons.wikimedia.org/wiki/File:Freeride_Lech.jpg",
-        "license": "CC BY-SA 3.0 AT",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/"
-      },
-      {
-        "alt": "A skier leans into a turn above the snowy meadows and woods of the Arlberg.",
-        "focus": "23% 61%",
-        "title": "Freeriding skiguides.jpg",
-        "author": "Andre Pedak",
-        "source": "https://commons.wikimedia.org/wiki/File:Freeriding_skiguides.jpg",
-        "license": "CC BY-SA 3.0 DE",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
-      }
+      "A skier in red bursts through deep powder among birches.",
+      "Mount Yotei beyond snow-covered trees at sunrise.",
+      "A little inn tucked under a thick blanket of snow."
     ]
   },
   {
     "id": "rocks",
     "name": "Rock Bottom",
-    "location": "Sierra Nevada, Spain",
+    "location": "Cairngorms, Scotland",
     "maxSlope": 27,
     "freshSnowCm": 1,
     "ascentM": 720,
@@ -340,45 +172,21 @@
     "distanceKm": 8.3,
     "time": "4 h 15 min",
     "aspect": "East",
-    "bio": "I put “ski touring” in my profile because “walking uphill with expensive luggage” got very few matches.",
-    "snow": "A thin ribbon of old slush, lightly seasoned with gravel. That white bit really does go almost all the way down if you squint.",
-    "view": "Big blue skies and an ibex with a better line than yours. See photo three.",
+    "bio": "My photos are recent. That white bit in the middle really does go almost all the way down if you squint.",
+    "snow": "A thin ribbon of old slush, lightly seasoned with granite. Skis optional for much of the ascent.",
+    "view": "Big moody skies and a silver loch. You’ll have a while to admire them on the walk out.",
     "prompt": "Please bring",
     "answer": "Your old skis. The ones you’ve already said goodbye to.",
     "photos": [
-      {
-        "alt": "A skier in yellow carries skis over rocky ground dotted with patches of snow.",
-        "focus": "38% 61%",
-        "title": "Skitour Sierra Nevada Spain.jpg",
-        "author": "Simon Höger",
-        "source": "https://commons.wikimedia.org/wiki/File:Skitour_Sierra_Nevada_Spain.jpg",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      },
-      {
-        "alt": "Back on skis under streaks of cloud in Spain’s Sierra Nevada.",
-        "focus": "39% 58%",
-        "title": "Skitour Sierra Nevada Spain spring.jpg",
-        "author": "Simon Höger",
-        "source": "https://commons.wikimedia.org/wiki/File:Skitour_Sierra_Nevada_Spain_spring.jpg",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      },
-      {
-        "alt": "An Iberian ibex looks back from beside a strip of snow near Pico del Veleta.",
-        "focus": "47% 63%",
-        "title": "Iberian ibex 01.jpg",
-        "author": "Por los caminos de Málaga",
-        "source": "https://commons.wikimedia.org/wiki/File:Iberian_ibex_01.jpg",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
-      }
+      "A skier carries skis over rocky, barely snow-covered ground.",
+      "A strip of melting snow between boulders and heather.",
+      "A close look at two freshly scratched ski bases."
     ]
   },
   {
     "id": "hut",
     "name": "Strudel Run",
-    "location": "Vorarlberg, Austria",
+    "location": "Bavarian Alps, Germany",
     "maxSlope": 25,
     "freshSnowCm": 16,
     "ascentM": 610,
@@ -389,43 +197,19 @@
     "aspect": "South",
     "bio": "A gentle climb through the trees to a warm hut. I’ve been told the descent is lovely too, but nobody ever mentions it in the reviews.",
     "snow": "A soft blanket over rolling meadows, with just enough pitch to link easy turns.",
-    "view": "Winter sun, long shadows and a thick dusting of icing sugar. Sorry, I’m looking at the menu again.",
+    "view": "A sunset over the Bavarian Alps, ideally framed by two mugs of tea.",
     "prompt": "My biggest red flag",
     "answer": "I said we could split a piece. I meant we could split a tray.",
     "photos": [
-      {
-        "alt": "Low sun casts a long shadow across the snow outside the Hochälpelealpe hut.",
-        "focus": "66% 43%",
-        "title": "Hochälpelealpe 1 Panorama.jpg",
-        "author": "böhringer friedrich",
-        "source": "https://commons.wikimedia.org/wiki/File:Hoch%C3%A4lpelealpe_1_Panorama.jpg",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
-      },
-      {
-        "alt": "Ski tourers climb a snowy meadow beside the forest in Vorarlberg.",
-        "focus": "61% 83%",
-        "title": "Hochälpele Tourengeher 2.JPG",
-        "author": "böhringer friedrich",
-        "source": "https://commons.wikimedia.org/wiki/File:Hoch%C3%A4lpele_Tourengeher_2.JPG",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
-      },
-      {
-        "alt": "Apple strudel with icing sugar and whipped cream at the Gaislachalm in Sölden.",
-        "focus": "51% 52%",
-        "title": "2015 0723 Apfelstrudel Gaislachalm Sölden.jpg",
-        "author": "Takeaway",
-        "source": "https://commons.wikimedia.org/wiki/File:2015_0723_Apfelstrudel_Gaislachalm_S%C3%B6lden.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "A glowing wooden hut beneath a pink alpine skyline.",
+      "Two mugs of tea and apple strudel on the porch.",
+      "Skiers making easy turns on a sunny meadow."
     ]
   },
   {
     "id": "wind",
     "name": "Wind Tunnel",
-    "location": "Graubünden, Switzerland",
+    "location": "Mont Blanc massif, France",
     "maxSlope": 39,
     "freshSnowCm": 4,
     "ascentM": 1480,
@@ -436,43 +220,19 @@
     "aspect": "West",
     "bio": "Great listener. You can tell me absolutely anything up here. I won’t hear a word of it.",
     "snow": "A corrugated crust on the ridge. The rest of the snow has moved to Italy.",
-    "view": "A summit cross if you’re lucky. Mostly the inside of your hood.",
+    "view": "Occasional granite spires, mostly the inside of your hood.",
     "prompt": "I’m surprisingly good at",
     "answer": "Taking your gloves off for you.",
     "photos": [
-      {
-        "alt": "Wind lifts snow around a ski tourer climbing Sur Carungas in the sun.",
-        "focus": "62% 43%",
-        "title": "Touring skier Sur Carungas.jpg",
-        "author": "Capricorn4049",
-        "source": "https://commons.wikimedia.org/wiki/File:Touring_skier_Sur_Carungas.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "A skier approaches the rocky summit and its cross under dark clouds.",
-        "focus": "60% 35%",
-        "title": "Sur Carungas Nord.jpg",
-        "author": "Capricorn4049",
-        "source": "https://commons.wikimedia.org/wiki/File:Sur_Carungas_Nord.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "A lone skier descends into a broad basin below Sur Carungas.",
-        "focus": "58% 50%",
-        "title": "Downhill from Sur Carungas.jpg",
-        "author": "Capricorn4049",
-        "source": "https://commons.wikimedia.org/wiki/File:Downhill_from_Sur_Carungas.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      }
+      "Wind lashes a skier on an exposed alpine ridge.",
+      "Long feathers of ice coat a summit cross.",
+      "A hood and goggles covered in windblown snow."
     ]
   },
   {
     "id": "bowl",
-    "name": "Blue Hour",
-    "location": "Spearhead Range, Canada",
+    "name": "Golden Hour",
+    "location": "Selkirk Mountains, Canada",
     "maxSlope": 33,
     "freshSnowCm": 39,
     "ascentM": 1160,
@@ -481,39 +241,15 @@
     "distanceKm": 11.8,
     "time": "5 h 45 min",
     "aspect": "Southwest",
-    "bio": "I booked us a double with a mountain view. I may have left out the bit about the zip for a front door.",
-    "snow": "Cold powder all the way to camp. Leave your skis standing upright or we’ll spend breakfast looking for them.",
-    "view": "A pink summit, a blue sky and a red tent. The nearest light switch is on your forehead.",
-    "prompt": "My idea of room service",
-    "answer": "I’ll make coffee. You unzip the door.",
+    "bio": "I’ve got a wide open bowl up top and perfectly spaced trees down low. I know you said one lap. I also know you packed a headlamp.",
+    "snow": "Soft, cold powder with little pillows tucked between the firs.",
+    "view": "Layer after layer of blue mountains, with the last sunlight spilling across the valley.",
+    "prompt": "Together we could",
+    "answer": "Put the second set of turns exactly between the first.",
     "photos": [
-      {
-        "alt": "A red tent and upright skis sit beneath a pink peak at blue hour.",
-        "focus": "27% 72%",
-        "title": "Skiing the Spearhead - 2.jpg",
-        "author": "Lucasgreenough",
-        "source": "https://commons.wikimedia.org/wiki/File:Skiing_the_Spearhead_-_2.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "Skiers trace a winding track across a wide slope in black and white.",
-        "focus": "53% 63%",
-        "title": "Skiing the Spearhead - 1.jpg",
-        "author": "Lucasgreenough",
-        "source": "https://commons.wikimedia.org/wiki/File:Skiing_the_Spearhead_-_1.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      },
-      {
-        "alt": "A skier in red leads a small group across the snow in the Spearhead Range.",
-        "focus": "69% 76%",
-        "title": "Skiing the Spearhead - 4.jpg",
-        "author": "Lucasgreenough",
-        "source": "https://commons.wikimedia.org/wiki/File:Skiing_the_Spearhead_-_4.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "A skier draws turns in gold light on a broad slope.",
+      "Afternoon sun over the snowy Selkirks.",
+      "Tracks wind through a sunlit evergreen forest."
     ]
   },
   {
@@ -530,37 +266,13 @@
     "aspect": "Northwest",
     "bio": "Still thinking about ski season in September? Come south. I have a volcano, a lake and an excellent excuse to skip the start of autumn.",
     "snow": "No fresh snow for a week. Just silky spring corn and a great big canvas for long turns.",
-    "view": "The snowy cone of Villarrica, a blue lake and a flock of birds with a better view than either of us.",
+    "view": "Blue water, black volcanic sand and another snowy cone on the horizon.",
     "prompt": "A perfect day ends with",
     "answer": "Ski boots off, feet in the water, sun slipping behind the lake.",
     "photos": [
-      {
-        "alt": "Birds fly past the snow-covered cone of Villarrica in golden light.",
-        "focus": "48% 62%",
-        "title": "Choroys y volcan Villarrica - Flickr - rgamper.jpg",
-        "author": "Ralf Christian Gamper",
-        "source": "https://commons.wikimedia.org/wiki/File:Choroys_y_volcan_Villarrica_-_Flickr_-_rgamper.jpg",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
-      },
-      {
-        "alt": "Climbers cross a snowfield below the plume at Villarrica’s summit.",
-        "focus": "35% 50%",
-        "title": "Villarrica volcano summit climbers.jpg",
-        "author": "Bkwillwm",
-        "source": "https://commons.wikimedia.org/wiki/File:Villarrica_volcano_summit_climbers.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "alt": "A small boat rests on the shore of Lake Villarrica beneath the volcano.",
-        "focus": "50% 47%",
-        "title": "Lago Villarrica mit Vulkan Villarrica.jpg",
-        "author": "Roberthelmlinger",
-        "source": "https://commons.wikimedia.org/wiki/File:Lago_Villarrica_mit_Vulkan_Villarrica.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      }
+      "A skier descends toward a blue lake and a distant volcano.",
+      "Two skiers climbing above an araucaria tree.",
+      "Skis by the lakeshore at sunset."
     ]
   }
 ]

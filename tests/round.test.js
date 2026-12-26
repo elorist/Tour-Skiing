@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import {
   dangerLevel, deal, decide, levels, matches, ROUND_SIZE,
   swipeDirection, undo, validRound
@@ -26,25 +26,11 @@ test('the catalogue contains enough distinct profiles and all the displayed fiel
   }
 });
 
-test('every photo has a distinct WebP, description, crop and source credit', async () => {
+test('each gallery has three distinct WebP images and descriptive alt text', async () => {
   const files = new Set();
-  const sources = new Set();
-  const images = await readdir(new URL('../docs/assets/tours/', import.meta.url));
   for (const t of tours) {
-    for (const [i, photo] of t.photos.entries()) {
-      for (const key of ['alt', 'title', 'author', 'license']) {
-        assert.ok(photo[key]?.trim(), `${t.id}: missing ${key} for photo ${i+1}`);
-      }
-      assert.match(photo.focus, /^(?:100|\d{1,2})% (?:100|\d{1,2})%$/);
-      const source = new URL(photo.source);
-      assert.equal(source.origin, 'https://commons.wikimedia.org');
-      assert.equal(decodeURIComponent(source.pathname), '/wiki/File:' + photo.title.replaceAll(' ', '_'));
-      sources.add(source.href);
-      const license = new URL(photo.licenseUrl);
-      assert.equal(license.origin, 'https://creativecommons.org');
-      const path = photo.license === 'CC0' ? '/publicdomain/zero/1.0/' :
-        '/licenses/' + photo.license.slice(3).toLowerCase().replaceAll(' ', '/') + '/';
-      assert.equal(license.pathname, path);
+    for (const [i, alt] of t.photos.entries()) {
+      assert.ok(alt.trim());
       const file = new URL(`../docs/assets/tours/${t.id}-${i + 1}.webp`, import.meta.url);
       const data = await readFile(file);
       assert.equal(data.toString('ascii', 0, 4), 'RIFF');
@@ -54,8 +40,6 @@ test('every photo has a distinct WebP, description, crop and source credit', asy
     }
   }
   assert.equal(files.size, tours.length * 3);
-  assert.equal(sources.size, files.size);
-  assert.equal(images.filter(name => name.endsWith('.webp')).length, files.size);
 });
 
 test('ten tours have no repeats and a replay opens differently', () => {
