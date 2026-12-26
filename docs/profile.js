@@ -109,7 +109,6 @@ function details(tour) {
       </button>
       <h3>${escapeText(tour.prompt)}</h3>
       <p>${escapeText(tour.answer)}</p>
-      <p class="fiction">Fictional tour and conditions · AI-generated photos</p>
       <button class="to-top secondary">${icon('up')} Back to photos</button>
     </div>`;
 }
