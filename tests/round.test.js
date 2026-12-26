@@ -21,6 +21,9 @@ test('the catalogue contains enough distinct profiles and all the displayed fiel
       assert.ok(Number.isFinite(t[key]) && t[key] >= 0, `${t.id}: ${key}`);
     }
     assert.ok(t.views <= 10 && t.maxSlope <= 90);
+    if ('coverY' in t) {
+      assert.ok(Number.isFinite(t.coverY) && t.coverY >= 0 && t.coverY <= 100, t.id);
+    }
     assert.ok(t.avalancheTomorrow === null || dangerLevel(t.avalancheTomorrow));
     assert.equal(t.photos.length, 3);
   }

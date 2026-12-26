@@ -167,6 +167,7 @@ export function buildProfile(tour, number) {
     current = (index + tour.photos.length) % tour.photos.length;
     image.src = photoUrl(tour, current);
     image.alt = tour.photos[current];
+    image.style.setProperty('--cover-y', current === 0 && tour.coverY != null ? `${tour.coverY}%` : '');
     bars.forEach((bar, i) => bar.classList.toggle('selected', i === current));
     find('.photo-count').textContent = `Photo ${current + 1} of ${tour.photos.length}`;
   }

@@ -4,7 +4,7 @@
 
 [Play Skinder](https://elorist.github.io/Tour-Skiing/)
 
-Meet ten ski tours. You might fall for an untouched powder bowl, a hut with excellent strudel or 23.8 km of absolutely flat snow.
+Meet ten of the 22 ski tours in each round. You might fall for an untouched powder bowl, a hut with excellent strudel or 23.8 km of absolutely flat snow.
 
 **Every tour, measurement and avalanche rating is fictional.** This is a parody. Never plan a trip from these cards. Consult the official local avalanche bulletin.
 
@@ -15,7 +15,7 @@ Meet ten ski tours. You might fall for an untouched powder bowl, a hut with exce
 - Scroll the card, swipe up or press **↑** for the bio, views and other details. Use the curved arrow or **Z** to undo.
 - Open **Matches** at any time. After ten decisions you get the complete list of right swipes. Open a match to see its profile again, undo the final swipe or play a new round.
 
-A first visit opens on Velvet Ridge. The other nine cards are drawn without replacement from the remaining eleven. Each replay starts on a different scenic tour, then shuffles the rest. The deck and choices are saved in this browser under `skinder:round:v1`. If local storage is unavailable, the current page still works in memory. There are no accounts, trackers or server-side votes.
+A first visit opens on Velvet Ridge. The other nine cards are drawn without replacement from the remaining 21. Each replay starts on a different scenic tour, then shuffles the rest. The deck and choices are saved in this browser under `skinder:round:v1`. If local storage is unavailable, the current page still works in memory. There are no accounts, trackers or server-side votes.
 
 ## Editing the tours
 
@@ -30,6 +30,7 @@ Edit [docs/tours.json](docs/tours.json). Each entry contains the card and the fu
 | `distanceKm`, `time`, `aspect` | Route length, duration and orientation |
 | `bio`, `snow`, `view`, `prompt`, `answer` | Profile text and dating prompt |
 | `photos` | Three image descriptions in gallery order |
+| `coverY` | Optional vertical crop position for the cover, from 0 (top) to 100 (bottom) |
 
 To add a tour, copy an entry and give it a unique lowercase ID. Put three portrait WebP files in [docs/assets/tours](docs/assets/tours) named `id-1.webp`, `id-2.webp` and `id-3.webp`, replacing `id` with that value. The first is the cover.
 
@@ -53,4 +54,4 @@ npm run test:browser
 
 ## Artwork
 
-The [36 gallery images](docs/assets/tours) are AI-generated illustrations of imagined tours. [Artwork notes](ARTWORK.md) include the prompt set. The site serves DM Sans locally under the [SIL Open Font License](docs/assets/fonts/OFL.txt).
+The [66 gallery images](docs/assets/tours) are AI-generated illustrations of imagined tours. [Artwork notes](ARTWORK.md) include the prompt set. The site serves DM Sans locally under the [SIL Open Font License](docs/assets/fonts/OFL.txt).

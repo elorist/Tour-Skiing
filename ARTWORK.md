@@ -83,6 +83,66 @@ Vast open powder bowl in the Selkirk Mountains of British Columbia at golden hou
 A spring corn snow ski descent of a high volcano in the Andes of Chile, an enormous breathtaking view and stark contrast between dry summer and snow. LEFT PHOTO: dramatic high angle from behind and above a tiny skier in red jacket with backpack in the center laying down elegant turns in smooth white spring snow that plunges down to a vast glowing sapphire lake ringed with green hills. Beyond that is a distinctive and large symmetrical snow-capped volcanic cone with a wisp of cloud rising into a cobalt sky at upper middle. Clear, warm sunny spring day. RIGHT PHOTO: Looking UP from the black volcanic scree toward the snow-white flanks of a magnificent domed stratovolcano in spring, two tiny skiers skinning uphill on the mid-distance snowfield. A native, distinctive Chilean araucaria tree frames the view off to one side, wispy white clouds above.
 ```
 
+### aurora-1.webp and aurora-2.webp
+
+```text
+Midwinter ski touring above the northern Icelandic coastline on the Troll Peninsula. LEFT PHOTO: An awe-inspiring, immersive night scene. Vivid ribbons of green aurora curl in an indigo starry sky above a broad blue snow ridge overlooking a black fjord and jagged white peaks. A tiny solitary ski tourer seen from behind in a tomato-red shell and graphite trousers with a small pack, on touring skis, poles and a lit headlamp is in the center of the left frame, 12 percent of photo height. Their headlamp softly illuminates the snow ahead. Curving parallel skin tracks rise to them from the foreground. Luminous, clear, realistically exposed moonlit snow, soft shadow texture. RIGHT PHOTO: Looking steeply down past wind-shaped blue snow drifts to a tiny cluster of amber fishing village lights on a curving stretch of black coast, dark snowy mountains beyond. Moody lilac twilight with a thin pink band left on the horizon, calm water reflecting the lights. No people or aurora here.
+```
+
+### queue-1.webp and queue-2.webp
+
+```text
+A popular Swiss ski touring summit on a brilliant cloudless spring Saturday in Valais. LEFT PHOTO: A striking high telephoto photograph of a comically long, tight single-file queue of thirty tiny backcountry ski tourers in assorted colorful outdoor clothing with packs and poles. They are skinning UP a smooth white snow slope. Their one packed track zigzags in a couple of broad hairpins around a snowy shoulder, the main line of people goes diagonally through the center of this left panel. From the bottom third to the crest, not all the same size, realistic details. Bright white snow and crisp blue shadows, distant snow-covered Alpine peaks across the top. No race bibs. RIGHT PHOTO: A different view from the rocky summit looking over a magnificent snowy Alpine horizon. In foreground, numerous colorful pairs of touring skis and poles stuck upright in the snow at different angles, almost blocking the whole panorama. A few dark backpacks lying on the snow. No text, signs, logos or close-up people.
+```
+
+### atlas-1.webp and atlas-2.webp
+
+```text
+A rare bluebird day of spring ski touring in the High Atlas of Morocco, huge contrast between bright snow and ochre mountain desert. LEFT PHOTO: Dynamic three-quarter view down and across the slope. A small backcountry skier wearing a turquoise shell, charcoal pants and a backpack, near the middle of this left panel (15 percent of frame height), carving a swooping turn on sunlit smooth white corn snow, thin glittering fan spraying out, the slope leads down to a deep red ochre valley with layer upon layer of bare russet mountains dissolving into haze. Mineral orange rock outcrops and white snow, high blue sky. RIGHT PHOTO: From a different angle far below, a telephoto view up a valley of the High Atlas, traditional small flat-roofed earthen Berber houses terraced into the red-brown hillside in the lower half, a few dark walnut trees, magnificent white snowfields streaking the rugged rose-colored mountain behind. Sunlit late afternoon, crisp bright blue sky, no people.
+```
+
+### glop-1.webp and glop-2.webp
+
+```text
+An unusually sticky spring ski outing in Slovenia’s Julian Alps, mild overcast light with depth and crisp detail. LEFT PHOTO: A wry medium-wide candid shot from the side. In the middle distance a single adult backcountry skier in a raspberry red ski jacket, dark touring pants and a small backpack has stopped to clean their ski on a snowy hillside. We see the whole person from head to toe occupying only the central third of this frame. They are standing still on the snow in their ski boots holding one full length alpine touring ski diagonally in front of them, turned so we can see a comically large buildup of clumpy wet snow stuck to the pink skin on the base of the ski. They stare at the snow with resignation. The second ski lies on the ground. Pale craggy limestone mountains dotted with dark pines beyond, lovely misty textures, some blue through clouds. RIGHT PHOTO: Extreme close-up outdoors of the fuzzy bright magenta climbing skin on the underside of a single upside-down ski. The ski crosses diagonally from bottom left to upper right in foreground. Multiple big irregular balls of clumpy wet snow have caked onto the pink mohair surface. Softly blurred snowy meadow and patches of dark spruce behind. No hands, no writing.
+```
+
+### train-1.webp and train-2.webp
+
+```text
+Swiss Rhaetian Alps in luminous low winter sunlight. LEFT PHOTO: An iconic alpine rail and ski touring travel editorial photograph. A bright scarlet narrow-gauge Swiss passenger train rounds a curve across a graceful old stone arched viaduct in the snowy midground near the center, framed by scattered dark green snow-wrapped firs. High snowy crags and blue sky. A small single backcountry skier in a golden yellow shell, with backpack and touring skis, skinning diagonally uphill across an untracked snowy meadow in the near foreground at 60% image height beneath the bridge, in profile with poles. Separation between train and skier, sparkling atmospheric depth, no visible text anywhere. RIGHT PHOTO: Glorious secluded downhill run through an open bowl in the Grisons. A curving set of fresh ski turns in soft snow leading down past a few bare golden larch trees to a little cluster of traditional Swiss houses below, huge rugged Alpine mountain layers with light snow on the summits, faint wisps of cloud, no people, no trains here. Lovely apricot sunset light.
+```
+
+### creek-1.webp and creek-2.webp
+
+```text
+Ski touring in the Vermont backcountry in a grim April thaw. LEFT PHOTO: Documentary photo of a backcountry skier from behind in a muted teal rain shell and pack with one pair of red skis strapped snugly upright on the pack. They stand at a complete stop on the near snowy bank in ski boots, longingly looking across a wide, very much unfrozen, lively dark woodland creek at the tempting white ski trail that continues on the opposite bank, with no bridge in sight. The skier occupies about 27 percent of image height, located at mid height just off center. Rounded mossy river rocks topped with wet snow, dense trees of bare dripping maple and dark hemlock, soft fog, slate tones. RIGHT PHOTO: A closer low viewpoint looking upstream. Two deep ski tracks in white slush lead to an abrupt end on a snow shelf over the water. A soggy thin dark fallen tree lies awkwardly across a fast, tea-colored rocky brook between undercut snowy banks. No people, no gear. Spectacularly unappealing but beautifully detailed.
+```
+
+### aspen-1.webp and aspen-2.webp
+
+```text
+A blissful deep midwinter powder morning in a grove of mature aspens in the Colorado Rockies. LEFT PHOTO: A skier wearing an arresting cobalt-blue jacket and orange goggles bursts toward the camera through a loose white cloud of snow in a powder turn. Seen between the tall white, dark-flecked trunks of beautifully spaced leafless aspens, adult skier occupies about 23% of left photo height, centered in that photo at mid-height. Low sun breaks through the trees from high on the left, its golden backlight picking out shimmering individual crystals and laying long blue stripes across soft drifts. Dynamic, candid, sharp. RIGHT PHOTO: Looking outward from an opening in this grove through two graceful white aspen trunks and wiry black twigs framing a magnificent view of Colorado’s Elk Mountains. Steep, ridged, dark russet peaks with snow-striped faces glowing pink in the alpenglow at sunrise beyond snow-laden spruce forest. Soft, untracked, rounded snow pillows, no people here.
+```
+
+### turns-1.webp and turns-2.webp
+
+```text
+A steep and absurdly repetitive skin track on a bare Spanish Pyrenees mountainside. LEFT PHOTO: Distant, sharply composed editorial photograph shot looking ACROSS from the opposite ridge, slightly downward. A pristine, smooth, continuous white snow slope fills almost the entire panel. Exactly ONE thin, continuous skin track draws a long series of at least eight very tight, acute hairpin switchbacks like a tall zigzag up the steep slope from bottom to top. Two tiny ski tourers in scarlet and yellow jackets seen in profile with their packs ascending halfway up on one traverse of this track. A few dark rock outcrops around edges, morning light brings out the track relief. No roads or paths, just one delicate ski track. RIGHT PHOTO: The view from this very laborious uphill ski tour back down a steep sunny white hillside to a distant deep blue alpine lake far below in the high Pyrenees, rough craggy tan granite pinnacles. Two long parallel tracks of touring skis going hard across the foreground then sharply doubling back. No people here.
+```
+
+### glacier-1.webp and glacier-2.webp
+
+```text
+Remote glacier ski touring in the Chugach Mountains of Alaska in fresh powder. LEFT PHOTO: A powerful vast composition in brilliant turquoise, deep blue and white. Two very small ski mountaineers in bright vermilion and gold jackets and backpacks on touring skis in side view crossing a wide, pristine powder plain at mid height, with a thin climbing track curling behind. Beyond them rises a spectacular, immense wall of sculptural translucent turquoise-blue glacial ice towers and huge spires with deeply fluted surfaces, topped with snow. Distant jagged white peaks touched by rosy morning light above, magical scale, icy clarity. The skiers are on a wide snowfield well away from the ice wall. RIGHT PHOTO: A high-angle overview of the Alaskan backcountry from the top of a sublime smooth snow ridge. Endless glaciated mountains and a deep river of blue-shadowed ice with sweeping curving dark moraine stripes far below between the summits, bright blue sky with wisps of cloud, peach light grazing the summits. No people.
+```
+
+### bunk-1.webp and bunk-2.webp
+
+```text
+An astonishingly tiny and remote alpine bivouac in the Italian Alps in winter, unglamorous accommodation, world-class scenery. LEFT PHOTO: A single small, very vivid red, weather-beaten metal bivouac hut with a low curved roof, one small square window and a very short front door partially buried in a snowdrift. The whole hut sits at the center of the left frame, occupying a third of frame height. A few pairs of skis and poles stuck in the snow beside it, footprints winding up to it, high jagged Italian snowy peaks behind under a deep blue late afternoon sky. No writing or signage. RIGHT PHOTO: A candid wide-angle photograph inside a tiny spartan, crowded mountain bivouac. Close parallel rows of narrow worn wooden bunks one above another with rumpled orange, mustard and blue sleeping bags, wool socks hanging from a string across the aisle, several pairs of modern bulky ski touring boots crammed into the narrow floor space. A single small window with white snow outside casts soft light into the warm amber wood-lined interior. No people in either photo.
+```
+
 ## Third photos
 
 The first file in each pair comes from the left panel, the second from the right.
@@ -126,4 +186,34 @@ Two different tours. LEFT PHOTO: a simple candid ski magazine action shot of two
 
 ```text
 Two different places in the mountains. LEFT PHOTO: a magical blue-shadowed snow-stuffed old-growth evergreen forest in the Selkirks in British Columbia, Canada. Low golden sun breaking through cathedral-like spruce trunks, heavy snow on branches, huge pillows of powder over fallen trees, a single pair of ski tracks playfully sneaking through the trees away in the distance. RIGHT PHOTO: A skier's viewpoint as the last sun sets on a vast intensely orange Chilean lake, reflecting fire red peach and lilac sky with a distant blue volcanic cone, viewed from a lakeside black sand beach at the end of a glorious warm spring tour, two bright red-orange touring skis with black alpine touring bindings resting against driftwood on the stony shore in the foreground. No people or writing.
+```
+
+### aurora-3.webp and queue-3.webp
+
+```text
+LEFT PHOTO: A serene winter evening at a small steaming outdoor geothermal pool at the foot of a snowy mountain on Iceland’s Troll Peninsula. From just over its weathered wooden rim in the lower foreground, warm steamy blue water and a few volcanic boulders overlook a tranquil ice-blue fjord surrounded by gleaming snow-covered mountains. Small village lights beyond the water, a hint of green aurora and stars above. No people. RIGHT PHOTO: An entirely different, comically overcrowded ski touring trailhead parking lot on a sunny Saturday morning in Valais, Switzerland, viewed from a little above and behind. Packed rows of hatchbacks and estate cars with rooftop ski boxes, squeezed bumper to bumper between high plowed banks of snow, line up into the distance. Dirty slush tracks on the access road, snowy mountain crags in bright sunshine behind. No readable text, numbers or signage.
+```
+
+### atlas-3.webp and glop-3.webp
+
+```text
+Two spring ski tour details, no people. LEFT PHOTO: An enticing candid travel photograph of two little Moroccan mint tea glasses, fresh sprigs of bright green mint and a traditional ornate silver teapot on a circular hammered metal tray on a sunlit rustic rooftop terrace in the High Atlas of Morocco. Rich golden tea, condensation, crisp raking light. Beyond, a softly out-of-focus ochre valley with terracotta houses and white snow-striped peaks under a blue sky. RIGHT PHOTO: A ski touring gear snapshot on the veranda of a mountain cabin in Slovenia on a soggy grey spring day. Two long strips of wet, vivid raspberry-pink fabric ski climbing skins, about a hand wide, grey metal tip loops and fine fluffy mohair texture, hung over a rough timber railing side by side to dry, bits of pine needles and clumps of icy snow still stuck on them. A patchy, wet snowy alpine valley and misty evergreens softly out of focus behind. No written words.
+```
+
+### train-3.webp and creek-3.webp
+
+```text
+LEFT PHOTO: Candid point of view inside a Swiss narrow gauge passenger train at sunset after a day ski touring. A dark red woven train seat at left, a mitten and a small paper cup of hot chocolate on a narrow train window table. Looking through the large window, a beautifully lit Swiss winter mountain valley with golden light on the snowy peaks, slight motion blur on snowy trees closest to the window. No logos or text, no people. RIGHT PHOTO: Humorous still life in a Vermont ski cabin after a wet day. A battered pair of open modern orange touring ski boots with buckles, resting in a shallow tray with puddles of melted snow on a rustic plank floor, a very soggy pair of grey and red striped wool socks hung on a little wooden drying rack nearby, beside a black cast-iron wood stove with an orange fire visible through the glass. Warm rich tones and fine tactile details. No writing or people.
+```
+
+### aspen-3.webp and turns-3.webp
+
+```text
+LEFT PHOTO: The last run of the day in a Colorado aspen grove. An intimate ski touring magazine photograph looking back up a gentle slope where two distinct sets of sinuous S-turn ski tracks weave through the untouched sparkling powder between tall, widely spaced white aspen trunks. Long blue shadows cutting across, relaxed late afternoon with golden winter light streaming in from the side. No people here. RIGHT PHOTO: An amusing, candid high-angle view from slightly behind a tired backcountry skier in a bright yellow ski jacket, deep blue trousers and grey climbing helmet sitting down in the snow to take a breather on a bright, steep mountainside in the Spanish Pyrenees. The resting skier sits near the center with both skis running parallel across the slope, two ski poles beside them. A series of tight zigzag uphill tracks snakes away far below the skier toward the bottom of the valley, dark granite crags in the distance. No signs or words.
+```
+
+### glacier-3.webp and bunk-3.webp
+
+```text
+LEFT PHOTO: A remote high ski expedition camp in the Chugach mountains in Alaska at deep blue twilight. A tiny orange dome expedition tent glowing from within on an endless pristine snowfield, rim of snow around the base, two upright touring skis and poles next to it. Dramatic distant peaks with a faint rose afterglow, thin crescent moon in a cobalt sky. Unreal scale, true mountain light. No people. RIGHT PHOTO: An intimate, slightly humorous documentary close-up in a very cramped mountain hut. TWO small bright ORANGE standard foam earplugs, each a short rounded cylinder, resting side by side in sharp focus in the middle on dark navy ripstop fabric of a crinkled puffy sleeping bag, in a dark honey-colored wooden alpine bunk beside the wall. The small frosted square window above and behind them shows out-of-focus snowy Italian peaks in cold morning light. These tiny simple earplugs are the most important things in the world. Very shallow depth of field, no people, no writing.
 ```
