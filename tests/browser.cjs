@@ -54,8 +54,10 @@ async function play(page, engine) {
   await page.click('#viewer .close');
   await $('.next').click();
   assert.match(await $('.hero').getAttribute('src'), /-1.webp/);
+  assert.equal(await $('.risk-text small').innerText(), 'Tomorrow');
   await $('.risk').click();
   await page.locator('#danger[open]').waitFor();
+  assert.equal(await page.innerText('#danger > p'), 'Velvet Ridge · Tomorrow');
   assert.match(await page.innerText('#danger .selected'), /Moderate/);
   await screenshot(page, engine + '-risk');
   await page.keyboard.press('Escape');
@@ -83,6 +85,7 @@ async function play(page, engine) {
   assert.equal(await page.locator('[data-match]').count(), 1);
   await page.click('[data-match]');
   await page.locator('#review[open]').waitFor();
+  assert.equal(await page.innerText('#review .risk-text small'), 'Tomorrow');
   await page.click('#review .expand');
   await page.keyboard.press('Escape');
   assert.equal(await page.locator('#review').isVisible(), true);

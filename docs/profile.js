@@ -24,9 +24,9 @@ function showDanger(tour) {
     ${closeButton('Close avalanche information')}
     <div class="big-warning">${icon('warning')}</div>
     <h2 id="danger-title">Avalanche danger</h2>
-    <p>${escapeText(tour.name)} · Tomorrow · Fictional</p>
+    <p>${escapeText(tour.name)} · Tomorrow</p>
     <div class="notice">
-      <strong>${level ? 'Fictional rating' : 'No rating available'}</strong>
+      <strong>${level ? 'About this rating' : 'No rating available'}</strong>
       <p>Skinder is a parody. Never use these sample conditions to plan a tour. Check the official local avalanche bulletin before heading out.</p>
     </div>
     <ol class="scale">${levels.slice(1).map((text, i) => `
@@ -147,7 +147,7 @@ export function buildProfile(tour, number) {
           </div>
           <button class="risk" aria-haspopup="dialog">
             ${icon('warning')}
-            <span class="risk-text"><strong>Avalanche risk</strong><small>Tomorrow · Fictional</small></span>
+            <span class="risk-text"><strong>Avalanche risk</strong><small>Tomorrow</small></span>
             ${rating(level)}
             ${icon('right')}
           </button>

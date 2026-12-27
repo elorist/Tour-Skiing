@@ -34,7 +34,7 @@ Edit [docs/tours.json](docs/tours.json). Each entry contains the card and the fu
 
 To add a tour, copy an entry and give it a unique lowercase ID. Put three portrait WebP files in [docs/assets/tours](docs/assets/tours) named `id-1.webp`, `id-2.webp` and `id-3.webp`, replacing `id` with that value. The first is the cover.
 
-The avalanche display uses the five labels from the [European Avalanche Danger Scale](https://www.avalanches.org/standards/avalanche-danger-scale/). Changing a number changes the example shown on that card. The site has no forecast feed. It deliberately keeps the fictional label visible. A live version would need a regional source, validity date, attribution and handling for missing or expired forecasts.
+The avalanche display uses the five labels from the [European Avalanche Danger Scale](https://www.avalanches.org/standards/avalanche-danger-scale/). Changing a number changes the example shown on that card. The site has no forecast feed. The help and avalanche details explain that the ratings are made up. A live version would need a regional source, validity date, attribution and handling for missing or expired forecasts.
 
 ## Running and testing
 
