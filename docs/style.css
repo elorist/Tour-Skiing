@@ -114,11 +114,13 @@ main {min-height:calc(100dvh - var(--header) - var(--top)); padding:var(--margin
 .photo-bars {display:flex; gap:5px; position:absolute; top:15px; left:17px; right:17px; pointer-events:none}
 .photo-bars i {flex:1; height:4px; background:#ffffff66; box-shadow:0 1px 3px #16203012; border-radius:5px}
 .photo-bars .selected {background:#fff}
-.position, .expand {position:absolute; top:33px; border-radius:99px; background:#11263d70; color:#fff; backdrop-filter:blur(12px); z-index:1}
+.position, .expand, .open-map {position:absolute; top:33px; border-radius:99px; background:#11263d85; color:#fff; backdrop-filter:blur(12px); z-index:1}
 .position {left:19px; height:33px; padding:0 13px; display:flex; align-items:center; gap:7px; font-size:14px; font-weight:700; letter-spacing:.15px; pointer-events:none}
 .position .icon {width:17px; height:17px}
 .expand, #review>.close {right:19px; width:36px; height:36px}
 .expand .icon {width:20px; height:20px}
+.open-map {right:64px; height:36px; gap:6px; padding:0 12px; font-size:14px; touch-action:pan-y pinch-zoom}
+.open-map .icon {width:17px; height:17px}
 .photo-nav {position:absolute; inset:0 50% 0 0; justify-content:flex-start; padding-left:13px; cursor:pointer; touch-action:pan-y pinch-zoom}
 .photo-nav.next {inset:0 0 0 50%; justify-content:flex-end; padding:0 13px 0 0}
 .photo-nav .icon {width:33px; height:33px; background:#17294442; border:1px solid #ffffff47; border-radius:50%; padding:6px; stroke-width:2.6; transition:background .16s}
@@ -132,15 +134,16 @@ main {min-height:calc(100dvh - var(--header) - var(--top)); padding:var(--margin
 .open-profile .icon {stroke-width:2.8; width:22px; height:22px; transition:transform .23s}
 .open-profile.returning .icon {transform:rotate(180deg)}
 .facts {padding:0 4.5% 4.5%; flex-shrink:0}
-.stats {display:grid; grid-template-columns:repeat(3,1fr); align-items:center; padding:4.7% 0}
-.stat {display:flex; gap:clamp(6px,2.1cqw,11px); align-items:center; justify-content:center; text-align:left}
+.stats {display:grid; grid-template-columns:repeat(4,1fr); align-items:center; padding:4.7% 0}
+.stat {text-align:center}
 .stat+.stat {border-left:1px solid var(--line)}
-.stat .icon {color:#418cfa; width:clamp(21px,5.9cqw,29px); height:auto; aspect-ratio:1; stroke-width:1.85}
-.stat:nth-child(2) .icon {color:#576d92}
-.stat:nth-child(3) .icon {color:#9466d9}
-.stat strong, .stat span, .risk small {display:block}
-.stat strong {font-size:clamp(15px,4.1cqw,20px); font-weight:800; letter-spacing:-.035em; line-height:1.24; white-space:nowrap}
-.stat span {font-size:clamp(11px,2.9cqw,14px); margin-top:1px; color:var(--muted); font-weight:540; white-space:nowrap}
+.stat .icon {color:#418cfa; width:clamp(15px,4.5cqw,21px); height:auto; aspect-ratio:1}
+.stat:nth-child(2) .icon {color:#169879}
+.stat:nth-child(3) .icon {color:#576d92}
+.stat:nth-child(4) .icon {color:#9466d9}
+.stat span, .risk small {display:block}
+.stat strong {display:flex; align-items:center; justify-content:center; gap:1cqw; font-size:clamp(14px,4cqw,18px); font-weight:800; letter-spacing:-.035em; line-height:1.24; white-space:nowrap}
+.stat span {font-size:clamp(11px,3cqw,14px); margin-top:3px; color:var(--muted); font-weight:540; white-space:nowrap}
 .risk {text-align:left; width:100%; border-radius:14px; background:#fff7e6; border:1px solid #ffe9ba; gap:2.7%; padding:11px 2.8% 11px 3.5%; touch-action:pan-y pinch-zoom}
 .risk>.icon:first-child {color:#c07a00; width:clamp(21px,5.5cqw,28px); height:auto; aspect-ratio:1}
 .risk-text {line-height:1.25}
@@ -188,6 +191,45 @@ dd {font-size:17px; font-weight:750}
 .primary {background:linear-gradient(110deg,#f14350,#d91c59); color:white; box-shadow:0 5px 16px #ef345420}
 .secondary {color:var(--muted); background:#f2f6fb}
 .primary .icon, .secondary .icon {width:20px; height:20px; stroke-width:2.3}
+
+.details .map-heading {margin:22px 0 10px; font-size:clamp(15px,4.2cqw,18px)}
+.map-surface {position:relative; overflow:hidden; background:#e4eedf}
+.map-preview {display:block; width:100%; aspect-ratio:1.5; border-radius:16px; touch-action:pan-y pinch-zoom}
+.map-preview>.icon {position:absolute; bottom:11px; right:11px; width:32px; height:32px; color:#fff; background:#11263d99; padding:7px; border-radius:50%}
+.map-layer {position:absolute; top:50%; left:50%; width:100%; aspect-ratio:1; transform:translate(-50%,-50%); pointer-events:none; line-height:1.2}
+.map-layer img {display:block; width:100%; height:100%}
+.map-place, .map-scale {font-size:clamp(11px,3.35cqw,16px); position:absolute; white-space:nowrap; color:#223850; font-weight:750; text-shadow:0 0 3px #fff,0 1px 3px #fff; -webkit-text-stroke:3px #fffffff2; paint-order:stroke fill}
+.map-point {position:absolute}
+.map-point::after {content:""; position:absolute; top:0; left:0; transform:translate(-50%,-50%); width:5px; height:5px; border:1.5px solid white; background:#324861; border-radius:50%; box-shadow:0 1px 3px #12283b44}
+.map-place {left:0; top:0; visibility:hidden}
+.map-pin {position:absolute; z-index:1; left:50%; top:50%; display:grid; place-items:center; width:clamp(28px,9cqw,42px); aspect-ratio:1; border-radius:50% 50% 50% 4px; background:var(--pink); transform:translate(-50%,-113%) rotate(-45deg); box-shadow:-2px 3px 8px #2c394f60; border:2px solid #fff}
+.map-pin .icon {width:57%; height:57%; color:#fff; fill:#fff; transform:rotate(45deg)}
+.map-scale {bottom:13px; left:16px; width:12.5%; text-align:center; font-size:11px; padding-bottom:1px; border-bottom:2px solid currentColor; box-shadow:0 1px #fff; pointer-events:none}
+.map-scale::before, .map-scale::after {content:""; position:absolute; bottom:0; width:2px; height:4px; background:currentColor}
+.map-scale::before {left:0}
+.map-scale::after {right:0}
+#area {width: min(720px,100vw - 28px); container-type:inline-size; overflow:auto; scrollbar-width:thin}
+#area header {padding:20px 68px 18px 22px}
+#area h2 {font-size:clamp(22px,6cqw,28px); line-height:1.15; letter-spacing:-.04em}
+#area-location {color:var(--muted); font-size:clamp(13px,3.55cqw,16px); margin-top:4px}
+#area .map-surface {isolation:isolate}
+.map-window {width:100%; aspect-ratio:1; max-height:clamp(260px,100dvh - 267px,530px); overflow:hidden; position:relative; cursor:grab; touch-action:none; user-select:none; -webkit-user-select:none}
+.map-window:active {cursor:grabbing}
+.map-window:focus-visible {outline:3px solid #285bdc; outline-offset:-3px}
+.map-controls {position:absolute; bottom:12px; right:12px; display:flex; background:#fff; border-radius:14px; box-shadow:0 3px 12px #17233c26}
+.map-controls button {width:42px; height:42px; color:#243c58}
+.map-controls button+button {border-left:1px solid var(--line)}
+.map-controls button:disabled {color:#b4bdcc}
+.map-controls .icon {height:21px; width:21px}
+#area dl {border-radius:0; background:#fff; grid-template-columns:repeat(3,1fr); gap:0; text-align:center; padding:20px 6px}
+#area dl div+div {border-left:1px solid var(--line)}
+#area dt {font-size:clamp(12px,3.5cqw,15px)}
+#area dd {font-size:clamp(17px,4.6cqw,21px); margin-top:3px}
+#area footer {padding:14px 20px; border-top:1px solid var(--line); font-size:13px; color:#526279}
+#area .source {float:right; font-size:inherit; font-weight:650; text-decoration:none}
+#area summary {width:fit-content; cursor:pointer}
+#area details p {margin-top:12px; line-height:1.5}
+#area .source:hover, #area summary:hover {text-decoration:underline}
 
 #results {width:min(100%,530px)}
 .summary {border-radius:var(--radius); background:white; padding:32px; text-align:center; box-shadow:var(--shadow)}
@@ -245,7 +287,7 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
 @media (hover:hover) {
   .match-button:hover {border-color:#ffbbcc; background:#fff8fa}
   .help-button:hover, .match-list button:hover {color:#e12857}
-  .photo-nav:hover .icon, .expand:hover {background:#1729448c}
+  .photo-nav:hover .icon, .expand:hover, .open-map:hover {background:#172944b8}
   .open-profile:hover {transform:translateY(-3px)}
   .risk:hover {background:#fff2d6}
   .choice:not(:disabled):hover {transform:translateY(-3px) scale(1.055)}
@@ -285,6 +327,7 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
   .photo-bars {top:13px; left:13px; right:13px; gap:4px}
   .position {left:15px; top:28px; font-size:13px; height:31px; padding:0 11px}
   .expand {right:14px; top:27px}
+  .open-map {right:58px; top:27px; font-size:13px}
   .identity h1 {font-size:clamp(25px,8.55cqw,38px)}
   .identity p {font-size:clamp(13px,3.9cqw,16px)}
   .open-profile {width:37px; height:37px}
@@ -319,9 +362,8 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
   .risk small {font-size:11px}
 }
 @container (max-width:335px) {
-  .stat {gap:4px}
-  .stat .icon {width:18px}
-  .stat strong {font-size:14px}
+  .stat .icon {width:14px}
+  .stat strong {font-size:13px; gap:2px}
   .risk {gap:5px; padding-inline:8px}
   .risk>.icon:first-child {width:17px}
   .rating {font-size:11px}
@@ -335,6 +377,19 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
   .facts {padding-bottom:12px}
 }
 @media (max-height:570px) and (orientation:landscape) {
+  #area[open] {--side:min(100dvh - 36px,52vw,414px); display:grid; height:var(--side); width:min(820px,100vw - 28px); grid-template-columns:var(--side) 1fr; grid-template-rows:auto auto 1fr}
+  #area .map-surface {grid-column:1; grid-row:1 / 4}
+  .map-window {max-height:none; height:100%}
+  #area .map-place {font-size:clamp(11px,3.8vh,14px)}
+  #area header {padding:17px 48px 6px 16px}
+  #area h2 {font-size:21px}
+  #area-location {font-size:13px}
+  #area .close {top:8px; right:8px; width:34px; height:34px}
+  #area dl {grid-template-columns:1fr; gap:5px; background:#f4f8fc; border-radius:14px; padding:10px 14px; margin:9px 14px 12px}
+  #area dl div {display:flex; align-items:center; justify-content:space-between; border:0}
+  #area dt {font-size:13px}
+  #area dd {font-size:15px; margin:0}
+  #area footer {padding:12px 16px; overflow:auto; font-size:12px}
   :root {--header:54px; --card-height:max(248px,100dvh - 78px - var(--top) - var(--bottom)); --action:58px; --margin:12px}
   #game {display:flex; width:min(100%,clamp(388px,119dvh,540px)); gap:25px}
   .hero {object-position:center min(var(--cover-y,36%),66%)}
@@ -348,7 +403,7 @@ dialog::backdrop {background:#0b1c3770; backdrop-filter:blur(6px)}
   .identity h1 {font-size:25px}
   .identity p {font-size:13px; margin-top:3px}
   .photo-bars {top:10px}
-  .position, .expand {top:21px}
+  .position, .expand, .open-map {top:21px}
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {transition:none!important; animation:none!important; scroll-behavior:auto!important}

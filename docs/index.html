@@ -74,7 +74,7 @@
       <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#heart"/></svg>
         <span>Swipe <strong>right</strong> to match or <strong>left</strong> to pass. You can also use the buttons or arrow keys.</span></li>
       <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#photos"/></svg>
-        <span>Tap the sides of a photo to browse. Swipe up, scroll or press <strong>↑</strong> for the full profile.</span></li>
+        <span>Tap the sides of a photo to browse. Tap <strong>Map</strong> to explore the area. Swipe up, scroll or press <strong>↑</strong> for the full profile.</span></li>
       <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#undo"/></svg>
         <span>Changed your mind? Tap <strong>Undo</strong> or press <strong>Z</strong>. After ten swipes, see all your matches.</span></li>
     </ul>
@@ -85,6 +85,44 @@
     <button type="button" class="primary" data-close>Got it</button>
   </dialog>
   <dialog id="danger" class="sheet" aria-labelledby="danger-title"></dialog>
+  <dialog id="area" aria-labelledby="area-title" aria-describedby="area-location">
+    <button class="close" aria-label="Close map" data-close autofocus>
+      <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#cross"/></svg>
+    </button>
+    <header>
+      <h2 id="area-title"></h2>
+      <p id="area-location"></p>
+    </header>
+    <div class="map-surface">
+      <div class="map-window" tabindex="0" role="group" aria-describedby="map-hint"></div>
+      <span class="map-scale"></span>
+      <div class="map-controls">
+        <button id="recenter" aria-label="Reset map" title="Reset map">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#center"/></svg>
+        </button>
+        <button id="zoom-out" aria-label="Zoom out" title="Zoom out">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#minus"/></svg>
+        </button>
+        <button id="zoom-in" aria-label="Zoom in" title="Zoom in">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#plus"/></svg>
+        </button>
+      </div>
+    </div>
+    <span id="map-hint" class="sr-only">Use the arrow keys to pan, plus and minus to zoom and Home to reset the map.</span>
+    <dl>
+      <div><dt>Start altitude</dt><dd id="area-start"></dd></div>
+      <div><dt>Ascent</dt><dd id="area-ascent"></dd></div>
+      <div><dt>Max altitude</dt><dd id="area-high"></dd></div>
+    </dl>
+    <footer>
+      <a class="source" target="_blank" rel="noopener noreferrer">OpenStreetMap ↗</a>
+      <details>
+        <summary>Map credits</summary>
+        <p>Relief produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+        <p>Place labels adapted from <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>). The pin shows the general area. Use a dedicated map for trip planning.</p>
+      </details>
+    </footer>
+  </dialog>
   <dialog id="review" aria-label="Matched tour"></dialog>
   <dialog id="viewer" aria-label="Photo viewer"></dialog>
   <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>

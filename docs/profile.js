@@ -1,4 +1,5 @@
 import { dangerLevel, levels, ROUND_SIZE } from './round.js';
+import { attachMap, metres } from './map.js';
 
 const viewer = document.querySelector('#viewer');
 const danger = document.querySelector('#danger');
@@ -82,11 +83,12 @@ function photoViewer(tour, index, onChange) {
 }
 
 function stat(symbol, value, label) {
-  return `<div class="stat">${icon(symbol)}<div><strong>${escapeText(value)}</strong><span>${label}</span></div></div>`;
+  return `<div class="stat"><strong>${icon(symbol)}${escapeText(value)}</strong><span>${label}</span></div>`;
 }
 
 function details(tour) {
   const fields = [
+    ['Start altitude', metres(tour.startAltitudeM)], ['Max altitude', metres(tour.altitudeM)],
     ['Max slope', `${tour.maxSlope}°`], ['Distance', `${tour.distanceKm} km`],
     ['Tour time', tour.time], ['Aspect', tour.aspect]
   ];
@@ -95,6 +97,11 @@ function details(tour) {
       <h2>About me</h2>
       <p>${escapeText(tour.bio)}</p>
       <dl>${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${escapeText(value)}</dd></div>`).join('')}</dl>
+      <h3 class="map-heading">${icon('pin')} ${escapeText(tour.location)}</h3>
+      <button class="map-preview map-surface" aria-haspopup="dialog" aria-label="Expand area map of ${escapeText(tour.location)}">
+        <span class="map-scale">10 km</span>
+        ${icon('expand')}
+      </button>
       <button class="detail-photo" data-photo="1" aria-label="Enlarge second photo">
         <img src="${photoUrl(tour, 1)}" alt="${escapeText(tour.photos[1])}" loading="lazy" draggable="false">
         ${icon('expand')}
@@ -129,6 +136,7 @@ export function buildProfile(tour, number) {
           ${reviewing ? '' : `<div class="position">${icon('stack')} ${number} / ${ROUND_SIZE}</div>`}
           <button class="photo-nav prev" aria-label="Previous photo">${icon('left')}</button>
           <button class="photo-nav next" aria-label="Next photo">${icon('right')}</button>
+          <button class="open-map" aria-haspopup="dialog" aria-label="Map of ${escapeText(tour.location)}">${icon('map')} Map</button>
           <button class="expand" aria-label="View full photo" title="View full photo">${icon('expand')}</button>
           <span class="sr-only photo-count" aria-live="polite"></span>
           <div class="identity">
@@ -142,7 +150,8 @@ export function buildProfile(tour, number) {
         <div class="facts">
           <div class="stats">
             ${stat('snow', `${tour.freshSnowCm} cm`, 'Fresh snow')}
-            ${stat('mountain', `${tour.ascentM.toLocaleString('en-US')} m`, 'Ascent')}
+            ${stat('ascent', metres(tour.ascentM), 'Ascent')}
+            ${stat('mountain', metres(tour.altitudeM), 'Max altitude')}
             ${stat('view', `${tour.views}/10`, 'Views')}
           </div>
           <button class="risk" aria-haspopup="dialog">
@@ -176,6 +185,7 @@ export function buildProfile(tour, number) {
   find('.next').onclick = () => select(current + 1);
   find('.expand').onclick = () => photoViewer(tour, current, select);
   find('.risk').onclick = () => showDanger(tour);
+  attachMap(card, tour);
   for (const button of card.querySelectorAll('[data-photo]')) {
     button.onclick = () => photoViewer(tour, Number(button.dataset.photo), select);
   }

@@ -46,6 +46,25 @@ async function play(page, engine) {
   await page.keyboard.press('Escape');
   assert.equal((await saved(page)).choices.length, 0);
 
+  const firstTour = require('../docs/tours.json')[0];
+  const high = firstTour.altitudeM.toLocaleString('en-US') + ' m';
+  assert.equal(await $('.stat:nth-child(3) strong').innerText(), high);
+  await $('.open-map').click();
+  const map = page.locator('#area[open] .map-layer');
+  await map.waitFor();
+  await map.locator('img').evaluate(img => img.decode());
+  assert.equal(await page.innerText('#area-location'), firstTour.location);
+  assert.equal(await page.innerText('#area-high'), high);
+  const original = await map.boundingBox();
+  await page.click('#zoom-in');
+  assert.ok((await map.boundingBox()).width > original.width);
+  await page.keyboard.press('ArrowRight');
+  assert.ok((await map.boundingBox()).x < original.x);
+  await page.click('#recenter');
+  assert.deepEqual(await map.boundingBox(), original);
+  await page.keyboard.press('Escape');
+  assert.equal((await saved(page)).choices.length, 0);
+
   await $('.next').click({position:{x:50,y:110}});
   assert.match(await $('.hero').getAttribute('src'), /-2.webp/);
   await $('.expand').click();
@@ -86,6 +105,11 @@ async function play(page, engine) {
   await page.click('[data-match]');
   await page.locator('#review[open]').waitFor();
   assert.equal(await page.innerText('#review .risk-text small'), 'Tomorrow');
+  await page.click('#review .map-preview');
+  assert.equal(await page.innerText('#area[open] #area-high'), high);
+  await page.click('#area .close');
+  assert.ok(await page.isVisible('#review[open]'));
+  await page.click('#review .to-top');
   await page.click('#review .expand');
   await page.keyboard.press('Escape');
   assert.equal(await page.locator('#review').isVisible(), true);
@@ -128,6 +152,11 @@ async function mobile(browser, engine, url, errors) {
       assert.ok(box.y + box.height <= height + 1, `${width}: controls below fold`);
     }
     await page.setViewportSize({width:390,height:844});
+    await page.tap(front + ' .open-map');
+    await page.locator('#area[open]').waitFor();
+    await page.tap('#zoom-in');
+    await page.tap('#area .close');
+    assert.deepEqual((await saved(page)).choices, []);
     await page.tap(front + ' .next');
     assert.match(await page.getAttribute(front + ' .hero','src'), /-2.webp/);
     await page.tap(front + ' .open-profile');

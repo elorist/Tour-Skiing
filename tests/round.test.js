@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { mapPoint } from '../docs/geo.js';
 import {
   dangerLevel, deal, decide, levels, matches, ROUND_SIZE,
   swipeDirection, undo, validRound
@@ -43,6 +44,27 @@ test('each gallery has three distinct WebP images and descriptive alt text', asy
     }
   }
   assert.equal(files.size, tours.length * 3);
+});
+
+test('every profile has plausible altitudes, a distinct area map and local labels', async () => {
+  const maps = new Set();
+  for (const { id, startAltitudeM, altitudeM, ascentM, map } of tours) {
+    assert.ok(Number.isInteger(startAltitudeM) && Number.isInteger(altitudeM), id);
+    assert.ok(altitudeM >= startAltitudeM && altitudeM - startAltitudeM <= ascentM, id);
+    assert.ok(Number.isFinite(map.lat) && Math.abs(map.lat) < 90, id);
+    assert.ok(Number.isFinite(map.lon) && Math.abs(map.lon) <= 180, id);
+    assert.deepEqual(mapPoint(map, map.lat, map.lon), { x: .5, y: .5 });
+    assert.ok(map.places.length > 0, id);
+    for (const [name, lat, lon] of map.places) {
+      const { x, y } = mapPoint(map, lat, lon);
+      assert.ok(name.trim() && x > 0 && x < 1 && y > 0 && y < 1, id + ' ' + name);
+    }
+    const data = await readFile(new URL(`../docs/assets/maps/${id}.webp`, import.meta.url));
+    assert.equal(data.toString('ascii', 8, 12), 'WEBP');
+    assert.ok(data.length > 1024);
+    maps.add(data.toString('base64'));
+  }
+  assert.equal(maps.size, tours.length);
 });
 
 test('ten tours have no repeats and a replay opens differently', () => {

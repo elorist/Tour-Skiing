@@ -6,6 +6,17 @@
     "maxSlope": 35,
     "freshSnowCm": 32,
     "ascentM": 1240,
+    "startAltitudeM": 1940,
+    "altitudeM": 3180,
+    "map": {
+      "lat": 46.55, "lon": 7.96,
+      "places": [
+        ["Interlaken", 46.684, 7.866],
+        ["Meiringen", 46.727, 8.187],
+        ["Kandersteg", 46.495, 7.673],
+        ["Fiesch", 46.4, 8.135]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 2,
     "distanceKm": 12.5,
@@ -29,6 +40,17 @@
     "maxSlope": 29,
     "freshSnowCm": 18,
     "ascentM": 680,
+    "startAltitudeM": 1080,
+    "altitudeM": 1760,
+    "map": {
+      "lat": 47.15, "lon": 11.31,
+      "places": [
+        ["Telfs", 47.307, 11.068],
+        ["Innsbruck", 47.263, 11.395],
+        ["Längenfeld", 47.074, 10.97],
+        ["Brennero", 47.006, 11.506]
+      ]
+    },
     "views": 1,
     "avalancheTomorrow": 2,
     "distanceKm": 6.4,
@@ -52,6 +74,16 @@
     "maxSlope": 36,
     "freshSnowCm": 24,
     "ascentM": 1090,
+    "startAltitudeM": 10,
+    "altitudeM": 1100,
+    "map": {
+      "lat": 69.57, "lon": 20.06,
+      "places": [
+        ["Svensby", 69.667, 19.833],
+        ["Skibotn", 69.391, 20.267],
+        ["Olderdalen", 69.604, 20.533]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 3,
     "distanceKm": 10.2,
@@ -75,6 +107,17 @@
     "maxSlope": 9,
     "freshSnowCm": 0,
     "ascentM": 310,
+    "startAltitudeM": 1080,
+    "altitudeM": 1390,
+    "map": {
+      "lat": 46.02, "lon": 6.51,
+      "places": [
+        ["Annemasse", 46.194, 6.238],
+        ["Morzine", 46.181, 6.707],
+        ["Sallanches", 45.944, 6.632],
+        ["Annecy", 45.909, 6.126]
+      ]
+    },
     "views": 2,
     "avalancheTomorrow": 1,
     "distanceKm": 11.6,
@@ -98,6 +141,17 @@
     "maxSlope": 42,
     "freshSnowCm": 20,
     "ascentM": 1370,
+    "startAltitudeM": 1720,
+    "altitudeM": 3090,
+    "map": {
+      "lat": 46.52, "lon": 12.01,
+      "places": [
+        ["Ortisei", 46.576, 11.672],
+        ["Cortina", 46.537, 12.139],
+        ["Moena", 46.377, 11.659],
+        ["Alleghe", 46.407, 12.023]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 3,
     "distanceKm": 9.8,
@@ -121,6 +175,16 @@
     "maxSlope": 3,
     "freshSnowCm": 6,
     "ascentM": 45,
+    "startAltitudeM": 1220,
+    "altitudeM": 1255,
+    "map": {
+      "lat": 60.32, "lon": 7.57,
+      "places": [
+        ["Eidfjord", 60.468, 7.072],
+        ["Haugastøl", 60.511, 7.87],
+        ["Bjornesfjorden", 60.171, 7.668]
+      ]
+    },
     "views": 0,
     "avalancheTomorrow": 1,
     "distanceKm": 23.8,
@@ -144,6 +208,17 @@
     "maxSlope": 31,
     "freshSnowCm": 58,
     "ascentM": 840,
+    "startAltitudeM": 370,
+    "altitudeM": 1210,
+    "map": {
+      "lat": 42.88, "lon": 140.65,
+      "places": [
+        ["Iwanai", 42.974, 140.509],
+        ["Akaigawa", 43.083, 140.817],
+        ["Kyōgoku", 42.863, 140.906],
+        ["Niseko", 42.779, 140.669]
+      ]
+    },
     "views": 9,
     "avalancheTomorrow": 4,
     "distanceKm": 7.6,
@@ -167,6 +242,16 @@
     "maxSlope": 27,
     "freshSnowCm": 1,
     "ascentM": 720,
+    "startAltitudeM": 495,
+    "altitudeM": 1215,
+    "map": {
+      "lat": 57.08, "lon": -3.67,
+      "places": [
+        ["Aviemore", 57.196, -3.826],
+        ["Kingussie", 57.08, -4.052],
+        ["Braemar", 57.006, -3.399]
+      ]
+    },
     "views": 6,
     "avalancheTomorrow": 1,
     "distanceKm": 8.3,
@@ -190,6 +275,17 @@
     "maxSlope": 25,
     "freshSnowCm": 16,
     "ascentM": 610,
+    "startAltitudeM": 930,
+    "altitudeM": 1540,
+    "map": {
+      "lat": 47.65, "lon": 11.8,
+      "places": [
+        ["Bad Tölz", 47.761, 11.559],
+        ["Miesbach", 47.789, 11.834],
+        ["Wörgl", 47.489, 12.062],
+        ["Kufstein", 47.583, 12.167]
+      ]
+    },
     "views": 9,
     "avalancheTomorrow": 2,
     "distanceKm": 7.2,
@@ -213,6 +309,17 @@
     "maxSlope": 39,
     "freshSnowCm": 4,
     "ascentM": 1480,
+    "startAltitudeM": 2010,
+    "altitudeM": 3490,
+    "map": {
+      "lat": 45.86, "lon": 6.87,
+      "places": [
+        ["Sallanches", 45.944, 6.632],
+        ["Megève", 45.857, 6.618],
+        ["Courmayeur", 45.797, 6.969],
+        ["Orsières", 46.029, 7.144]
+      ]
+    },
     "views": 3,
     "avalancheTomorrow": 4,
     "distanceKm": 13.4,
@@ -236,6 +343,16 @@
     "maxSlope": 33,
     "freshSnowCm": 39,
     "ascentM": 1160,
+    "startAltitudeM": 1400,
+    "altitudeM": 2560,
+    "map": {
+      "lat": 51.13, "lon": -117.8,
+      "places": [
+        ["Revelstoke", 50.997, -118.195],
+        ["Rogers Pass", 51.3, -117.518],
+        ["Mt. Sir Donald", 51.263, -117.431]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 3,
     "distanceKm": 11.8,
@@ -259,6 +376,17 @@
     "maxSlope": 34,
     "freshSnowCm": 0,
     "ascentM": 1530,
+    "startAltitudeM": 1250,
+    "altitudeM": 2780,
+    "map": {
+      "lat": -39.41, "lon": -71.94,
+      "places": [
+        ["Villarrica", -39.286, -72.228],
+        ["Pucón", -39.282, -71.954],
+        ["Curarrehue", -39.36, -71.587],
+        ["Coñaripe", -39.57, -72.004]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 2,
     "distanceKm": 14.6,
@@ -282,6 +410,16 @@
     "maxSlope": 29,
     "freshSnowCm": 14,
     "ascentM": 810,
+    "startAltitudeM": 70,
+    "altitudeM": 880,
+    "map": {
+      "lat": 65.98, "lon": -18.72,
+      "places": [
+        ["Dalvík", 65.97, -18.529],
+        ["Siglufjörður", 66.152, -18.908],
+        ["Hofsós", 65.9, -19.433]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 2,
     "distanceKm": 8.6,
@@ -306,6 +444,17 @@
     "maxSlope": 32,
     "freshSnowCm": 23,
     "ascentM": 1130,
+    "startAltitudeM": 1980,
+    "altitudeM": 3110,
+    "map": {
+      "lat": 46.05, "lon": 7.6,
+      "places": [
+        ["Sion", 46.227, 7.356],
+        ["Zermatt", 46.02, 7.749],
+        ["Verbier", 46.1, 7.227],
+        ["Saas-Fee", 46.108, 7.927]
+      ]
+    },
     "views": 3,
     "avalancheTomorrow": 2,
     "distanceKm": 10.7,
@@ -329,6 +478,17 @@
     "maxSlope": 34,
     "freshSnowCm": 0,
     "ascentM": 1260,
+    "startAltitudeM": 2600,
+    "altitudeM": 3860,
+    "map": {
+      "lat": 31.08, "lon": -7.91,
+      "places": [
+        ["Asni", 31.247, -7.979],
+        ["Amizmiz", 31.217, -8.232],
+        ["Setti Fatma", 31.225, -7.678],
+        ["Talat-n-Ya’qoub", 30.989, -8.189]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 2,
     "distanceKm": 11.2,
@@ -353,6 +513,17 @@
     "maxSlope": 26,
     "freshSnowCm": 8,
     "ascentM": 650,
+    "startAltitudeM": 1260,
+    "altitudeM": 1910,
+    "map": {
+      "lat": 46.34, "lon": 13.8,
+      "places": [
+        ["Tarvisio", 46.506, 13.587],
+        ["Bovec", 46.338, 13.552],
+        ["Bled", 46.369, 14.117],
+        ["Tolmin", 46.183, 13.733]
+      ]
+    },
     "views": 7,
     "avalancheTomorrow": 2,
     "distanceKm": 7.8,
@@ -376,6 +547,17 @@
     "maxSlope": 30,
     "freshSnowCm": 21,
     "ascentM": 920,
+    "startAltitudeM": 1480,
+    "altitudeM": 2400,
+    "map": {
+      "lat": 46.6, "lon": 9.78,
+      "places": [
+        ["Thusis", 46.697, 9.439],
+        ["Zernez", 46.699, 10.093],
+        ["Savognin", 46.597, 9.598],
+        ["St. Moritz", 46.499, 9.843]
+      ]
+    },
     "views": 9,
     "avalancheTomorrow": 2,
     "distanceKm": 13.6,
@@ -400,6 +582,17 @@
     "maxSlope": 24,
     "freshSnowCm": 2,
     "ascentM": 570,
+    "startAltitudeM": 430,
+    "altitudeM": 1000,
+    "map": {
+      "lat": 44.28, "lon": -72.88,
+      "places": [
+        ["Richmond", 44.405, -72.993],
+        ["Montpelier", 44.26, -72.575],
+        ["Bristol", 44.133, -73.079],
+        ["Stowe", 44.465, -72.685]
+      ]
+    },
     "views": 2,
     "avalancheTomorrow": 1,
     "distanceKm": 9.4,
@@ -424,6 +617,16 @@
     "maxSlope": 31,
     "freshSnowCm": 36,
     "ascentM": 780,
+    "startAltitudeM": 2680,
+    "altitudeM": 3460,
+    "map": {
+      "lat": 39.01, "lon": -106.94,
+      "places": [
+        ["Aspen", 39.191, -106.818],
+        ["Crested Butte", 38.87, -106.988],
+        ["Marble", 39.072, -107.189]
+      ]
+    },
     "views": 9,
     "avalancheTomorrow": 3,
     "distanceKm": 8.2,
@@ -447,6 +650,17 @@
     "maxSlope": 37,
     "freshSnowCm": 9,
     "ascentM": 1180,
+    "startAltitudeM": 1530,
+    "altitudeM": 2710,
+    "map": {
+      "lat": 42.63, "lon": 0.93,
+      "places": [
+        ["Vielha", 42.702, 0.796],
+        ["Barruera", 42.505, 0.801],
+        ["Espot", 42.578, 1.087],
+        ["Farrera", 42.497, 1.272]
+      ]
+    },
     "views": 8,
     "avalancheTomorrow": 3,
     "distanceKm": 9.6,
@@ -471,6 +685,16 @@
     "maxSlope": 38,
     "freshSnowCm": 27,
     "ascentM": 1460,
+    "startAltitudeM": 580,
+    "altitudeM": 2040,
+    "map": {
+      "lat": 61.09, "lon": -148.88,
+      "places": [
+        ["Girdwood", 60.943, -149.166],
+        ["Eklutna Glacier", 61.217, -148.992],
+        ["Lake George", 61.25, -148.617]
+      ]
+    },
     "views": 10,
     "avalancheTomorrow": 3,
     "distanceKm": 18.3,
@@ -495,6 +719,17 @@
     "maxSlope": 33,
     "freshSnowCm": 17,
     "ascentM": 1340,
+    "startAltitudeM": 1690,
+    "altitudeM": 3030,
+    "map": {
+      "lat": 45.6, "lon": 7.31,
+      "places": [
+        ["Aosta", 45.738, 7.317],
+        ["Verres", 45.667, 7.689],
+        ["Tignes", 45.496, 6.925],
+        ["Noasca", 45.453, 7.315]
+      ]
+    },
     "views": 8,
     "avalancheTomorrow": 3,
     "distanceKm": 12.1,
