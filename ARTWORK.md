@@ -143,6 +143,54 @@ Remote glacier ski touring in the Chugach Mountains of Alaska in fresh powder. L
 An astonishingly tiny and remote alpine bivouac in the Italian Alps in winter, unglamorous accommodation, world-class scenery. LEFT PHOTO: A single small, very vivid red, weather-beaten metal bivouac hut with a low curved roof, one small square window and a very short front door partially buried in a snowdrift. The whole hut sits at the center of the left frame, occupying a third of frame height. A few pairs of skis and poles stuck in the snow beside it, footprints winding up to it, high jagged Italian snowy peaks behind under a deep blue late afternoon sky. No writing or signage. RIGHT PHOTO: A candid wide-angle photograph inside a tiny spartan, crowded mountain bivouac. Close parallel rows of narrow worn wooden bunks one above another with rumpled orange, mustard and blue sleeping bags, wool socks hanging from a string across the aisle, several pairs of modern bulky ski touring boots crammed into the narrow floor space. A single small window with white snow outside casts soft light into the warm amber wood-lined interior. No people in either photo.
 ```
 
+### tahoe-1.webp and tahoe-2.webp
+
+```text
+West shore of Lake Tahoe in California. LEFT PHOTO: An extraordinary Sierra Nevada bluebird powder day, photographed mid-descent looking downhill, with a turquoise bay fading to deep cobalt water far below, snow-covered forested mountains on the far shore. One skier wearing a bright tangerine jacket and a dark backpack, small but clear at the center 52% down the frame, banking a smooth parallel turn in brilliant soft powder, a fan of fine crystals suspended against the blue. Tall snow-laden Jeffrey pines framing the edges. Big sense of depth, sparkling side light. RIGHT PHOTO: Looking out from the snowy granite cliffs above Emerald Bay. A tiny tree-covered rocky island in sapphire green water, concentric curves of sheltered sandy coves with white snow on the beaches and conifer-covered hills, delicate morning mist. Framed by a pair of tall dark pine trunks, no people.
+```
+
+### signal-1.webp and signal-2.webp
+
+```text
+A backcountry ski tour in the Black Forest, Germany in February. LEFT PHOTO: a wry documentary photograph taken from behind a lone small backcountry skier in a teal shell with mustard backpack, black pants, two poles and touring skis, skinning up a gently rounded snowy summit. In place of a majestic summit cross stands a massive, ugly German concrete telecommunications tower sprouting dozens of circular dish antennas and a tall red and white mast with icy railings. Place skier centrally 60 percent down the left photo, tower looming directly above with its dish cluster near 35 percent down. Moody pale cloudy sky, rime ice on conifers. The humor is the industrial summit. RIGHT PHOTO: The obstructed view looking outward from that summit, close-up of chunky frost crystals on a chain-link fence in sharp focus. A muted grey satellite dish and squat utility shed block most of the view of dark forested hills in mist on the other side. No signage, no writing.
+```
+
+### svaneti-1.webp and svaneti-2.webp
+
+```text
+A glorious winter morning high above an ancient Svan village in Upper Svaneti, Caucasus mountains, Georgia. LEFT PHOTO: a single ski tourer seen from behind in a red shell and charcoal backpack on a curved track through sparkling white snow, central about 52 percent down the frame. Midground a cluster of square roofed medieval Svan stone defensive towers among snowy slate rooftops on the hillside. In the background an immense jagged wall of snowy Caucasus peaks with a twin summit lit peach by sunrise, crisp blue sky. Evocative documentary travel photography. RIGHT PHOTO: From a high vantage looking down an untouched skiable snowfield at golden hour, two long fluid sets of recent powder S-turns gliding down toward the deep valley flanked by snowy jagged peaks. Only a few tiny houses in the distance, no people, low raking rose-gold sun across the snow.
+```
+
+### pasture-1.webp and pasture-2.webp
+
+```text
+Spring ski touring on a Swiss Jura farm in very poor snow conditions. LEFT PHOTO: a funny candid documentary photo of a brown and white Swiss dairy cow, inquisitive face and brass bell, standing squarely in the middle of a green muddy alpine meadow. At lower center, seen from the skier's point of view, two red tips of alpine touring skis protrude from a thin ragged remnant of snow that ends abruptly in wet grass just before the cow. Cow's nose at center, small weathered farmhouse and patches of thinning snow on wooded hills behind. Bright spring sky, rolling mountains. RIGHT PHOTO: from far away a single ski tourer walking uphill in dark boots, chartreuse shell jacket, long skis strapped upright to their backpack and two ski poles in their hands, trudging along a muddy grassy path between wooden fence posts. A few dirty snow remnants under distant fir trees, hazy bright afternoon. No other people, no text.
+```
+
+### ghosts-1.webp and ghosts-2.webp
+
+```text
+A winter backcountry ski tour among the famous juhyo snow monsters on Mount Zao, Tohoku, Japan. LEFT PHOTO: A surreal but true-to-life snow mountain landscape of towering, lumpy, fantastically sculpted white rime-encased conifers, no exposed branches, hundreds of individually different fluffy cauliflower-shaped white giants on gently rolling hills. One tiny skier in a vivid red jacket and dark trousers with two poles on a winding skin track between them, seen from behind in the middle about 55% down the frame. Exquisite warm peach low winter afternoon light, pale lavender shadows, rich serene blue sky. RIGHT PHOTO: Macro winter field photograph in pale early sunshine, focusing on delicate featherlike white rime crystals growing sideways off the flank of a totally snow-clad fir tree at right, backdrop of a whole misty forest of out-of-focus giant tree forms stretching away downhill. No people here. No graphics, no artificial lighting.
+```
+
+### falsepeak-1.webp and falsepeak-2.webp
+
+```text
+A long and deceptive ski tour in the barren alpine high country of Rondane, Norway under dramatic moody cloud. LEFT PHOTO: compressed telephoto perspective looking up a seemingly endless rolling stairway of rounded snow-covered mountain crests, each staggered pale snowy ridge higher than the last and interrupted by a small dark pile of stones. A bright yellow-jacketed lone backcountry skier with poles seen from behind, about 9% of the entire photo height, central at 54 percent from top on the nearest rise, one set of thin ski tracks snaking up the next false summit, thin light on distant hills, grey blue layered shadows. RIGHT PHOTO: From the top of a crest, a crisp close view of a simple small cairn of stacked flat black rocks in wind-packed snow, about knee height, with a much higher snow slope looming behind it, only the tip of a similar cairn near the very top of the hill in the far distance. No trees or buildings. Quiet understated mountain humor.
+```
+
+### etna-1.webp and etna-2.webp
+
+```text
+Spring ski mountaineering on the flanks of Mount Etna in Sicily, Italy, early morning in March. LEFT PHOTO: vivid and surprising view from a small volcanic ridge. One skier, bright cobalt ski jacket and trousers, orange backpack, making an elegant parallel turn on bright white spring snow, small but clear center 55% down. Broad stripes of black exposed volcanic scoria curve around the snowfield. Beyond, a perfectly formed rusty-red cinder cone, a band of green foothills and the coastline curving into the deep blue Ionian sea far below. Bluebird day, low golden sunshine. RIGHT PHOTO: a very different view up the mountain from rim height, a sweeping abstract crescent of black lava around a small side crater half filled with gleaming snow, jagged snow-capped volcanic summit massif in the background with a tiny wisp of white steam against a clean cobalt sky. Rich basalt textures and deep blue shadows, no people, no eruption, no molten lava.
+```
+
+### shutters-1.webp and shutters-2.webp
+
+```text
+A spring ski tour to a shut Austrian mountain inn in the Salzburg Alps. LEFT PHOTO: a handsome rustic timber mountain chalet stands on a snowy sun-drenched terrace below tall glistening mountains. Every single window is covered by firmly closed pairs of dark green wooden shutters, the door barred. One ski tourer seen from behind in a red shell, helmet and black backpack stands at the closed door in disbelief, hands on hips. Lean one pair of skis against the wall near the skier. Center the skier and door vertically and horizontally. Stacks of upside-down wooden terrace benches, snow right up to the silent hut, warm alpine sunshine. No signs or words. RIGHT PHOTO: Intimate sharp close-up of a sturdy old brass padlock hanging closed through a galvanized steel hasp across two weathered wooden door boards, a tiny rim of frost on the steel, flecks of dark green paint, sparkling side light. No people, no lettering or labels.
+```
+
 ## Third photos
 
 The first file in each pair comes from the left panel, the second from the right.
@@ -216,4 +264,28 @@ LEFT PHOTO: The last run of the day in a Colorado aspen grove. An intimate ski t
 
 ```text
 LEFT PHOTO: A remote high ski expedition camp in the Chugach mountains in Alaska at deep blue twilight. A tiny orange dome expedition tent glowing from within on an endless pristine snowfield, rim of snow around the base, two upright touring skis and poles next to it. Dramatic distant peaks with a faint rose afterglow, thin crescent moon in a cobalt sky. Unreal scale, true mountain light. No people. RIGHT PHOTO: An intimate, slightly humorous documentary close-up in a very cramped mountain hut. TWO small bright ORANGE standard foam earplugs, each a short rounded cylinder, resting side by side in sharp focus in the middle on dark navy ripstop fabric of a crinkled puffy sleeping bag, in a dark honey-colored wooden alpine bunk beside the wall. The small frosted square window above and behind them shows out-of-focus snowy Italian peaks in cold morning light. These tiny simple earplugs are the most important things in the world. Very shallow depth of field, no people, no writing.
+```
+
+### tahoe-3.webp and signal-3.webp
+
+```text
+LEFT PHOTO: a dreamy and intimate skiers' après-ski moment on a wintry dock at Lake Tahoe, shot from waist height. A well-used pair of brilliant orange backcountry skis with black touring bindings rests against a chunky timber post on the left. A short snow-dusted wooden pier stretches into cobalt-blue lake water reflecting peach sky and distant snowy mountains at sunset. No boats. RIGHT PHOTO: deadpan winter still life at a ski summit in the Black Forest, Germany. Two deep red insulated mittens and a slim black modern smartphone with a totally dark blank mirror-like screen lie together on a rough timber picnic table, a thin crust of snow surrounding them. A red and white radio mast and frosty firs out of focus in the distance. No people, overlay text or logos.
+```
+
+### svaneti-3.webp and pasture-3.webp
+
+```text
+Two very different end-of-tour moments. LEFT PHOTO: A hot round golden Georgian khachapuri cheese-filled bread with one triangular slice cut out and pulled a little away so the melting white cheese stretches from it, above a thick dark wooden board on a rustic farmhouse table. A soft warm window looking out onto a blurred winter Svan village with snowy rooftops and a stone tower. Steam in the sunlight, inviting tactile food photography. RIGHT PHOTO: A funny first person view looking down at two bright lime-green plastic ski touring boots with dark metal buckles, on the feet of someone in black ski pants, standing side by side ankle deep in sticky brown mud in a Swiss spring pasture. Boot shells splattered with large clods of mud, spring grass and a few bright yellow dandelions all around, glimpse of a single dirty strip of melting snow in the distance. No skis, no logos or lettering.
+```
+
+### ghosts-3.webp and falsepeak-3.webp
+
+```text
+LEFT PHOTO: intimate travel photograph in an old little Japanese onsen town at dusk in winter. A single glowing red paper lantern with NO writing hanging from the timber eaves of a cozy wooden bathhouse, warm amber light in the gridded windows along a narrow snow-covered street, steam curling up from a shallow stone channel, heavy snow on roofs and soft indigo evening. No signs, no people. RIGHT PHOTO: wry high-altitude snack break in the treeless Norwegian mountains. An opened plain silver foil wrapper holding just ONE tiny remaining broken square of dark chocolate and a few crumbs lying on a folded yellow ski glove atop a flat bare patch of rock. The chocolate and foil are the center of the image in sharp focus. Beyond, out-of-focus barren rounded snowy ridges under a grey sky. A few dark rocks stick out of the snow. No text or branding.
+```
+
+### etna-3.webp and shutters-3.webp
+
+```text
+Two contrasting after-ski lunches, no people. LEFT PHOTO: a small clear glass heaped with frosty pale yellow Sicilian lemon granita and one little silver spoon beside a glossy golden brioche bun on a simple white plate on an outdoor café table. A bright yellow lemon with green leaves, warm vibrant sunlight, deep blue Mediterranean with a dark strip of rocky Sicilian coastline blurred beyond, rich natural textures and reflections. RIGHT PHOTO: candid close-up of a ridiculously squashed and flattened little cheese sandwich, misshapen brown bread roll with a tiny bit of yellow cheese poking out of one side, unwrapped in crumpled translucent wax paper. It sits on a red ski backpack at the foot of a closed timber mountain cabin with blurry green closed shutters, a dusting of snow and the feet of overturned wooden benches visible in the background. Crisp cold winter daylight. No logos or words.
 ```

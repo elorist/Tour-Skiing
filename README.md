@@ -4,7 +4,7 @@
 
 [Play Skinder](https://elorist.github.io/Tour-Skiing/)
 
-Meet ten of the 22 ski tours in each round. You might fall for an untouched powder bowl, a hut with excellent strudel or 23.8 km of absolutely flat snow.
+Meet ten of the 30 ski tours in each round. You might fall for an untouched powder bowl, a hut with excellent strudel or 23.8 km of absolutely flat snow.
 
 **Every tour, measurement and avalanche rating is fictional.** This is a parody. Never plan a trip from these cards. Consult the official local avalanche bulletin.
 
@@ -17,7 +17,7 @@ Meet ten of the 22 ski tours in each round. You might fall for an untouched powd
 - Scroll the card, swipe up or press **↑** for the bio, views and other details. Use the curved arrow or **Z** to undo.
 - Open **Matches** at any time. After ten decisions you get the complete list of right swipes. Open a match to see its profile again, undo the final swipe or play a new round.
 
-A first visit opens on Velvet Ridge. The other nine cards are drawn without replacement from the remaining 21. Each replay starts on a different scenic tour, then shuffles the rest. The deck and choices are saved in this browser under `skinder:round:v1`. If local storage is unavailable, the current page still works in memory. There are no accounts, trackers or server-side votes.
+A first visit opens on Velvet Ridge. The other nine cards are drawn without replacement from the remaining 29. Each replay starts on a different scenic tour, then shuffles the rest. The deck and choices are saved in this browser under `skinder:round:v1`. If local storage is unavailable, the current page still works in memory. There are no accounts, trackers or server-side votes.
 
 ## Editing the tours
 
@@ -51,7 +51,7 @@ To add a map or change its centre, install [sharp](https://sharp.pixelplumbing.c
 
 Relief produced using [Copernicus WorldDEM-90](https://registry.opendata.aws/copernicus-dem/) © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The renderer converts surface heights into shaded relief with locally scaled colours.
 
-Place labels were selected and rounded from [GeoNames](https://www.geonames.org/export/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with additional landmarks including [Rogers Pass](https://apps.gov.bc.ca/pub/bcgnws/names/24081.html), [Mount Sir Donald](https://en.wikipedia.org/wiki/Mount_Sir_Donald), [Haugastøl](https://en.wikipedia.org/wiki/Haugast%C3%B8l_Station), [Hofsós](https://en.wikipedia.org/wiki/Hofs%C3%B3s), [Marble](https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/175531), [Eklutna Glacier](https://mapcarta.com/24068670) and [Lake George](https://en.wikipedia.org/wiki/Knik_Glacier).
+Place labels were selected and rounded from [GeoNames](https://www.geonames.org/export/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with additional landmarks including [Pyramid Peak](https://en.wikipedia.org/wiki/Pyramid_Peak_%28El_Dorado_County%2C_California%29), [Rogers Pass](https://apps.gov.bc.ca/pub/bcgnws/names/24081.html), [Mount Sir Donald](https://en.wikipedia.org/wiki/Mount_Sir_Donald), [Haugastøl](https://en.wikipedia.org/wiki/Haugast%C3%B8l_Station), [Hofsós](https://en.wikipedia.org/wiki/Hofs%C3%B3s), [Marble](https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/175531), [Eklutna Glacier](https://mapcarta.com/24068670) and [Lake George](https://en.wikipedia.org/wiki/Knik_Glacier).
 
 ## Running and testing
 
@@ -71,4 +71,4 @@ npm run test:browser
 
 ## Artwork
 
-The [66 gallery images](docs/assets/tours) are AI-generated illustrations of imagined tours. [Artwork notes](ARTWORK.md) include the prompt set. The site serves DM Sans locally under the [SIL Open Font License](docs/assets/fonts/OFL.txt).
+The [90 gallery images](docs/assets/tours) are AI-generated illustrations of imagined tours. [Artwork notes](ARTWORK.md) include the prompt set. The site serves DM Sans locally under the [SIL Open Font License](docs/assets/fonts/OFL.txt).
